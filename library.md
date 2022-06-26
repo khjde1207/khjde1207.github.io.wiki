@@ -14,21 +14,26 @@
 
 ## open file
 [![Open File](https://img.youtube.com/vi/0O_P5vMXI7E/0.jpg)](https://www.youtube.com/watch?v=0O_P5vMXI7E)
+
 [Back to index](#Back-to-index])
 
 ## Delete and rename files
 [![Merge files](https://img.youtube.com/vi/HcxIeoevFt4/0.jpg)](https://www.youtube.com/watch?v=HcxIeoevFt4)
+
 [Back to index](#Back-to-index])
 
 ## Merge files
 [![Combine files](https://img.youtube.com/vi/gQICIQlQ2lk/0.jpg)](https://www.youtube.com/watch?v=gQICIQlQ2lk)
+
 [Back to index](#Back-to-index])
 
 ## Convert ZIP image files
 [![Convert ZIP image file](https://img.youtube.com/vi/l7AkpkbZnz4/0.jpg)](https://www.youtube.com/watch?v=l7AkpkbZnz4)
+
 [Back to index](#Back-to-index])
 
 
 ## newline theorem
 [![Newline](https://img.youtube.com/vi/Pai4NlHjerM/0.jpg)](https://www.youtube.com/watch?v=Pai4NlHjerM)
+
 [Back to index](#Back-to-index])
