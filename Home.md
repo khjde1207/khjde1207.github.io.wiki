@@ -3,7 +3,7 @@ How to use OpenTextViewer
 # List
 
 
-1. [library](https://github.com/khjde1207/khjde1207.github.io/wiki/%EB%82%B4%EC%84%9C%EC%9E%AC)
+1. [library](https://github.com/khjde1207/khjde1207.github.io/wiki/library)
 
 
 <!--   2. [Settings](https://github.com/khjde1207/khjde1207.github.io/wiki/%EC%84%A4%EC%A0%95) -->
