@@ -2,10 +2,10 @@
 
 ## index
 
-1. [Open File](#File-Open)
-2. [Delete File and Rename](#Delete File-and-Rename)
-3. [Combine files](#file-merge)
-4. [Convert ZIP image file](#ZIP-image-file-convert)
+1. [Open File](#open-file)
+2. [Delete File and Rename](#Delete-and-rename-files)
+3. [Merge files](#Merge-files)
+4. [Convert ZIP image files](#Convert-ZIP-image-files)
 5. [newline theorem](#newline-theorem)
 
 
