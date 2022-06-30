@@ -13,7 +13,7 @@
 
 
 ## 파일 열기
-[![파일 열기](https://img.youtube.com/vi/0O_P5vMXI7E/0.jpg)](https://www.youtube.com/watch?v=0O_P5vMXI7E)
+[![파일 열기](https://img.youtube.com/vi/TGwAYk4_sy0/0.jpg)](https://www.youtube.com/watch?v=TGwAYk4_sy0)
 [목차로 돌아가기](#목차)
 
 ## 파일삭제 및 이름변경
@@ -25,10 +25,10 @@
 [목차로 돌아가기](#목차)
 
 ## ZIP 이미지 파일 변환
-[![ZIP 이미지 파일 변환](https://img.youtube.com/vi/l7AkpkbZnz4/0.jpg)](https://www.youtube.com/watch?v=l7AkpkbZnz4)
+[![ZIP 이미지 파일 변환](https://img.youtube.com/vi/zqBzKOjKeq4/0.jpg)](https://www.youtube.com/watch?v=zqBzKOjKeq4)
 [목차로 돌아가기](#목차)
 
 
 ## 개행 정리
-[![개행 정리](https://img.youtube.com/vi/Pai4NlHjerM/0.jpg)](https://www.youtube.com/watch?v=Pai4NlHjerM)
+[![개행 정리](https://img.youtube.com/vi/0fGwzXF0pfA/0.jpg)](https://www.youtube.com/watch?v=0fGwzXF0pfA)
 [목차로 돌아가기](#목차)
