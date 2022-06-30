@@ -13,7 +13,7 @@
 
 
 ## open file
-[![Open File](https://img.youtube.com/vi/0O_P5vMXI7E/0.jpg)](https://www.youtube.com/watch?v=0O_P5vMXI7E)
+[![Open File](https://img.youtube.com/vi/TGwAYk4_sy0/0.jpg)](https://www.youtube.com/watch?v=TGwAYk4_sy0)
 
 [Back to index](#Back-to-index])
 
@@ -28,12 +28,12 @@
 [Back to index](#Back-to-index])
 
 ## Convert ZIP image files
-[![Convert ZIP image file](https://img.youtube.com/vi/l7AkpkbZnz4/0.jpg)](https://www.youtube.com/watch?v=l7AkpkbZnz4)
+[![Convert ZIP image file](https://img.youtube.com/vi/zqBzKOjKeq4/0.jpg)](https://www.youtube.com/watch?v=zqBzKOjKeq4)
 
 [Back to index](#Back-to-index])
 
 
 ## newline theorem
-[![Newline](https://img.youtube.com/vi/Pai4NlHjerM/0.jpg)](https://www.youtube.com/watch?v=Pai4NlHjerM)
+[![Newline](https://img.youtube.com/vi/0fGwzXF0pfA/0.jpg)](https://www.youtube.com/watch?v=0fGwzXF0pfA)
 
 [Back to index](#Back-to-index])
