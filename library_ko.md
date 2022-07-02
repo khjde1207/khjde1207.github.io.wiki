@@ -17,11 +17,11 @@
 [목차로 돌아가기](#목차)
 
 ## 파일삭제 및 이름변경
-[![파일 합치기](https://img.youtube.com/vi/HcxIeoevFt4/0.jpg)](https://www.youtube.com/watch?v=HcxIeoevFt4)
+[![파일 합치기](https://img.youtube.com/vi/Vx0Woyn_b_c/0.jpg)](https://www.youtube.com/watch?v=Vx0Woyn_b_c)
 [목차로 돌아가기](#목차)
 
 ## 파일 합치기
-[![파일 합치기](https://img.youtube.com/vi/gQICIQlQ2lk/0.jpg)](https://www.youtube.com/watch?v=gQICIQlQ2lk)
+[![파일 합치기](https://img.youtube.com/vi/pWxGbNm4YCc/0.jpg)](https://www.youtube.com/watch?v=pWxGbNm4YCc)
 [목차로 돌아가기](#목차)
 
 ## ZIP 이미지 파일 변환
