@@ -18,12 +18,12 @@
 [Back to index](#Back-to-index])
 
 ## Delete and rename files
-[![Merge files](https://img.youtube.com/vi/HcxIeoevFt4/0.jpg)](https://www.youtube.com/watch?v=HcxIeoevFt4)
+[![Merge files](https://img.youtube.com/vi/Vx0Woyn_b_c/0.jpg)](https://www.youtube.com/watch?v=Vx0Woyn_b_c)
 
 [Back to index](#Back-to-index])
 
 ## Merge files
-[![Combine files](https://img.youtube.com/vi/gQICIQlQ2lk/0.jpg)](https://www.youtube.com/watch?v=gQICIQlQ2lk)
+[![Combine files](https://img.youtube.com/vi/pWxGbNm4YCc/0.jpg)](https://www.youtube.com/watch?v=pWxGbNm4YCc)
 
 [Back to index](#Back-to-index])
 
