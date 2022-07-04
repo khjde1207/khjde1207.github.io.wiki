@@ -145,9 +145,13 @@
 ---
 
 ## 동기화 기능
+
 [![파일 열기](https://img.youtube.com/vi/kXZgyTni52w/0.jpg)](https://www.youtube.com/watch?v=kXZgyTni52w)
+
 [목록으로 돌아가기](#목록) 
 
 ---
 ## 필터 기능
+
+
 [목록으로 돌아가기](#목록) 
