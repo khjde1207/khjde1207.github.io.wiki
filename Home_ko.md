@@ -59,7 +59,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/Vx0Woyn_b_c/0.jpg)](https://www.youtube.com/watch?v=Vx0Woyn_b_c)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -67,7 +67,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/pWxGbNm4YCc/0.jpg)](https://www.youtube.com/watch?v=pWxGbNm4YCc)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -75,7 +75,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/0fGwzXF0pfA/0.jpg)](https://www.youtube.com/watch?v=0fGwzXF0pfA)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -83,7 +83,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/TGwAYk4_sy0/0.jpg)](https://www.youtube.com/watch?v=TGwAYk4_sy0)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 
 ---
@@ -92,7 +92,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/zqBzKOjKeq4/0.jpg)](https://www.youtube.com/watch?v=zqBzKOjKeq4)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -100,7 +100,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/tFBlJQj07Y0/0.jpg)](https://www.youtube.com/watch?v=tFBlJQj07Y0)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -108,7 +108,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/tpm9v4P_nyk/0.jpg)](https://www.youtube.com/watch?v=tpm9v4P_nyk)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -116,7 +116,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/evZJ0bWQKc0/0.jpg)](https://www.youtube.com/watch?v=evZJ0bWQKc0)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -124,7 +124,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/r7yLhecQel8/0.jpg)](https://www.youtube.com/watch?v=r7yLhecQel8)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -132,7 +132,7 @@
 
 [![파일 열기](https://img.youtube.com/vi/0iINMPMGcGg/0.jpg)](https://www.youtube.com/watch?v=0iINMPMGcGg)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
@@ -140,14 +140,14 @@
 
 [![파일 열기](https://img.youtube.com/vi/4ramB6V57AA/0.jpg)](https://www.youtube.com/watch?v=4ramB6V57AA)
 
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 
 ## 동기화 기능
 [![파일 열기](https://img.youtube.com/vi/kXZgyTni52w/0.jpg)](https://www.youtube.com/watch?v=kXZgyTni52w)
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
 
 ---
 ## 필터 기능
-[목차로 돌아가기](#목록) 
+[목록으로 돌아가기](#목록) 
