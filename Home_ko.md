@@ -60,7 +60,8 @@
 
 ## 내서재 폴더, 정렬, 삭제
 
-[![파일 열기](https://img.youtube.com/vi/Vx0Woyn_b_c/0.jpg)](https://www.youtube.com/watch?v=Vx0Woyn_b_c)
+![파일 열기](https://img.youtube.com/vi/TGwAYk4_sy0/0.jpg)
+[영상보기](https://www.youtube.com/watch?v=TGwAYk4_sy0)
 
 길게 눌러 드래그가 가능 합니다. 
 
