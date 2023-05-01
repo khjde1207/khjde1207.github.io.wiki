@@ -1,193 +1,190 @@
-# TTS Text Viewer 설정 기능
 
-## 목록
+# TTS Text Viewer setting function
 
-[설정버튼 숨기기 기능](#설정-숨기기-기능)
-
-[위치이동, 검색, 북마크 기능](#위치이동기능)
-
-[레이아웃 및 컨트롤러 설정](#레이아웃-및-컨트롤러-설정)
-
-[일괄수정기능](#일괄수정기능)
-
-[편집 및 실시간 OCR 설명](#편집-및-실시간-OCR-설명)
-
-[암기용으로 사용되는 반복재생](#암기용으로-사용되는-반복재생)
-
-[자동 다음 파일 열기](#자동-다음-파일-열기)
-
-[북마크/메모 공유 기능](#북마크/메모-공유-기능)
-
-[마지막줄 유지 기능](#마지막줄-유지-기능)
-
-[mp3 파일생성 기능](#mp3-파일생성-기능)
-
-[번역기능](#번역기능)
-
-[스크롤 속도 조절 기능](#스크롤-속도-조절-기능)
+## List
 
 ---
 
-## 설정버튼 숨기기 기능
+[Setting button hide function](#Setting-button-hide-function)
 
-뷰어 우상단에 설정 버튼이 항상 표시되어 있습니다.
+[Setting button hide function](#Setting-button-hide-function)
 
-이 설정버튼이 거슬릴경우 설정 버튼을 안보이게 할 수 있습니다.
+[Bookmark/memo sharing function](#Bookmark/memo-sharing-function)
 
-설정 버튼을 안보이게 하더라도 화면 우측에서 좌측으로 드래그 하여 간단한 설정 화면을 열 수 있습니다.
+[Layout and controller settings](#Layout-and-controller-settings)
 
-[![설정버튼 숨기기 기능](https://img.youtube.com/vi/yb9h-of5EGU/0.jpg)](https://youtube.com/shorts/yb9h-of5EGU?feature=share)
+[Batch correction function](#Batch-correction-function)
 
-[목록으로 돌아가기](#목록)
+[Editing and real-time OCR explained](#Editing-and-real-time-OCR-explained)
 
----
+[Repeat playback used for memorization](#Repeat-playback-used-for-memorization)
 
-## 위치이동, 검색, 북마크 기능
+[Automatically open next file](#Automatically-open-next-file)
 
-위치 이동, 검색, 북마크는 기능은 뷰어 우상단 메뉴아이콘 옆에 화살표 가 있는 버튼을 눌러 호출 할수 있습니다.
+[Keep Last Line](#Keep-Last-Line)
 
-이 버튼은 꺼고 켤 수 있습니다.
+[Translation function](#Translation-function)
 
-버튼 기능을 끄더라도 우상단 읽는 위치 % 버튼을 눌러 호출 할 수 도 있습니다.
-
-원래 이동 버튼은 따로 없고 % 버튼으로만 호출 했었지만, 읽는 위치 가 버튼인지 직관적으로 알 수가 없어 버튼도 추가 하였습니다.
-
-[![위치이동기능](https://img.youtube.com/vi/lSw5BT1jCjY/0.jpg)](https://youtube.com/shorts/lSw5BT1jCjY?feature=share)
-
-[목록으로 돌아가기](#목록)
+[Scroll speed control function](#Scroll-speed-control-function)
 
 ---
 
-## 북마크/메모 공유 기능
+## Setting button hide function
 
-북마크 기능입니다.
+	The settings button is always displayed at the top right of the viewer.
+	
+	If this setting button bothers you, you can make it invisible.
+	
+	Even if you hide the settings button, you can open a simple settings screen by dragging from the right side of the screen to the left.
 
-설정에서 북마크 기능을 활성화 하면 뷰어에서 텍스트를 길게 눌러 사용할수 있습니다.
+[![Setting button hide function](https://img.youtube.com/vi/yb9h-of5EGU/0.jpg)](https://youtube.com/shorts/yb9h-of5EGU?feature=share)
 
-현재 보는 부분을 북마크로 따로 지정 할 수도 있고 인상 깊은 문장을 저장 해뒀다가 나중에 공유하거나 다시 볼 수 있습니다.
-
-북마크는 히스토리에 따로 저장하기 때문에 원본 파일이 지워져도 북마크는 지워지지 않습니다.
-
-다만 편집 기능을 이용하여 원본이 편집 된경우 북마크 을 지우고 다시 설정 해야 할 수 도 있어요.
-
-위치값이 달라져서 제대로 표시 안될거에요.
-
-[![북마크/메모 공유 기능](https://img.youtube.com/vi/-Mpg4-bjoFU/0.jpg)](https://youtube.com/shorts/-Mpg4-bjoFU?feature=share)
-
-[목록으로 돌아가기](#목록)
+[List](#List)
 
 ---
 
-## 레이아웃 및 컨트롤러 설정
+## Setting button hide function
 
-레이아웃 은 화면을 9 분할로 나누어서 터치, 더블탭, 드래그 기능을 할당 할 수 있습니다.
+	The settings button is always displayed at the top right of the viewer.
+	
+	If this setting button bothers you, you can make it invisible.
+	
+	Even if you hide the settings button, you can open a simple settings screen by dragging from the right side of the screen to the left.
 
-밝기 조절, TTS 음량 조절, 다음페이지, 이전페이지, 설정 열기, 북마크, 동기화, 전체화면 등 여러 기능을 단축키로 지정 할 수 있습니다.
+[![Setting button hide function](https://img.youtube.com/vi/lSw5BT1jCjY/0.jpg)](https://youtube.com/shorts/lSw5BT1jCjY?feature=share)
 
-컨트롤러 설정은 블루투스 컨트롤러를 위해 제작 한 기능 입니다.
-
-거치대에 폰을 거치 해놓고 누워서 조이콘으로 페이지 넘기다가 자연스럼게 잠들 수 있습니다.
-
-[![레이아웃 및 컨트롤러 설정](https://img.youtube.com/vi/U-VrCFh7qRE/0.jpg)](https://youtube.com/shorts/U-VrCFh7qRE?feature=share)
-
-[목록으로 돌아가기](#목록)
+[List](#List)
 
 ---
 
-## 일괄수정기능
+## Bookmark/memo sharing function
 
-일괄 수정 기능은 특정 패턴을 통해 파일 전체를 수정 하는 기능입니다.
+	This is a bookmark feature.
+	
+	If you activate the bookmark function in the settings, you can use it by long-pressing the text in the viewer.
+	
+	You can designate the part you are currently viewing as a bookmark, or you can save impressive sentences and share them or view them again later.
+	
+	Bookmarks are stored separately in the history, so even if the original file is deleted, the bookmarks are not deleted.
+	
+	However, if the original has been edited using the edit function, you may need to delete the bookmark and set it again.
+	
+	The position value is different, so it will not be displayed properly.
 
-이 기능 사용자에 따라 다르게 쓰일 수 있지만 초기 도입 의도는 OCR 처리 이후 보편적으로 발생하는 인식 오류를 개선 하기 위해 도입 하였습니다.
+[![Bookmark/memo sharing function](https://img.youtube.com/vi/-Mpg4-bjoFU/0.jpg)](https://youtube.com/shorts/-Mpg4-bjoFU?feature=share)
 
-설정 - 일괄 수정 - 다운로드 메뉴 를 보시면 자주 발생하는 인식 오류를 미리 등록 하였습니다.
-
-현재는 한국어 만 등록 되어 있습니다.
-
-다른 국가도 제보 기능을 이용해서 제보 해주시면 추가 할 수 있습니다.
-
-[![일괄수정기능](https://img.youtube.com/vi/TEVSdBv56Qc/0.jpg)](https://youtube.com/shorts/TEVSdBv56Qc?feature=share)
-
-[목록으로 돌아가기](#목록)
-
----
-
-## 편집 및 실시간 OCR 설명
-
-편집 기능입니다.
-
-전문 편집 기능을 제공하지는 못하지만 현재 보는 위치에서 3000 자 정도를 편집 할 수 있습니다.
-
-텍스트 뷰어는 수십 메다 단위릐 파일을 보기 때문에 이걸 한번에 편집 을 시도하면 자꾸 폰이 다운되더라고요.
-
-학습용으로 사용하시는 분도 계셔서 편집 / 카메라를 이용한 실시간 OCR 기능을 추가 하였습니다.
-
-[![편집 및 실시간 OCR 설명](https://img.youtube.com/vi/zCf33E9P-f4/0.jpg)](https://youtube.com/shorts/zCf33E9P-f4?feature=share)
-
-[목록으로 돌아가기](#목록)
+[List](#List)
 
 ---
 
-## 암기용으로 사용되는 반복재생
+## Layout and controller settings
 
-반복 재생 기능입니다.
+	Layout divides the screen into 9 divisions, so you can assign touch, double tap, and drag functions.
+	
+	Various functions such as brightness control, TTS volume control, next page, previous page, open settings, bookmark, synchronization, full screen, etc. can be assigned as shortcut keys.
+	
+	Controller Settings is a feature created for Bluetooth controllers.
+	
+	You can lie down with your phone on the cradle, turn pages with the Joy-Con, and fall asleep naturally.
 
-영상으로 사용방법을 익혀 주세요. 나중에 외워야할 부분이 생긴다면 이 반복 기능을 이용해 보세요.
+[![Layout and controller settings](https://img.youtube.com/vi/U-VrCFh7qRE/0.jpg)](https://youtube.com/shorts/U-VrCFh7qRE?feature=share)
 
-쓰면서 듣고 쓰면서 말하는게 제일 좋은 암기 방법 이지만 지하철이나 버스 안에서 는 듣기만 해야 하니까요.
-
-[![암기용으로 사용되는 반복재생](https://img.youtube.com/vi/WeDCFCtyANQ/0.jpg)](https://youtube.com/shorts/WeDCFCtyANQ?feature=share)
-
-[목록으로 돌아가기](#목록)
-
----
-
-## 자동 다음 파일 열기
-
-파일 끝에 도달 하면 자동으로 다음 파일을 열어서 보거나 들을 수 있습니다.
-
-[![자동 다음 파일 열기](https://img.youtube.com/vi/l-uuXucfz9A/0.jpg)](https://youtube.com/shorts/l-uuXucfz9A?feature=share)
-
-[목록으로 돌아가기](#목록)
+[List](#List)
 
 ---
 
-## 마지막줄 유지 기능
+## Batch correction function
 
-페이지를 넘길때 마지막 줄이 맨 첫줄로 유지되는 기능입니다.
+	The batch edit function is a function that modifies the entire file through a specific pattern.
+	
+	This function can be used differently depending on the user, but the initial intention was to improve recognition errors that commonly occur after OCR processing.
+	
+	If you look at Settings - Bulk Modification - Download menu, frequently occurring recognition errors have been registered in advance.
+	
+	Currently, only Korean is registered.
+	
+	Other countries can be added if you report them using the report function.
 
-[![마지막줄 유지 기능](https://img.youtube.com/vi/SKpYRFG5swQ/0.jpg)](https://youtube.com/shorts/SKpYRFG5swQ?feature=share)
+[![Batch correction function](https://img.youtube.com/vi/TEVSdBv56Qc/0.jpg)](https://youtube.com/shorts/TEVSdBv56Qc?feature=share)
 
-[목록으로 돌아가기](#목록)
-
----
-
-## 번역기능
-
-번역 기능입니다.
-
-번역기능을 활성화 하고 시작 , 끝 언어를 지정하면 번역을 사용 할 수 있습니다.
-
-로컬 번역은 구글 머신러닝 을 사용하여 번역 합니다.
-
-웹 번역은 브라우져 를 이용합니다. 가능한 경우 가상으로 브라우져를 띄워 번역 결과를 추출해 오지만 그게 안되는 번역 사이트의 경우 웹브라우져로 번역 결과를 보여주게 됩니다.
-
-[![번역기능](https://img.youtube.com/vi/_b7O1Dnue0E/0.jpg)](https://youtube.com/shorts/_b7O1Dnue0E?feature=share)
-
-[목록으로 돌아가기](#목록)
+[List](#List)
 
 ---
 
-## 스크롤 속도 조절 기능
+## Editing and real-time OCR explained
 
-스크롤 속도 조절기능 입니다.
+	This is an editing function.
+	
+	It doesn't offer professional editing features, but you can edit about 3000 characters from where you are looking.
+	
+	Since the text viewer sees files of tens of meda units, the phone keeps crashing when I try to edit this at once.
+	
+	Some people use it for learning, so we added a real-time OCR function using editing / camera.
 
-부르러운 스크롤 기능을 켜고 끌 수 있습니다.
+[![Editing and real-time OCR explained](https://img.youtube.com/vi/zCf33E9P-f4/0.jpg)](https://youtube.com/shorts/zCf33E9P-f4?feature=share)
 
-스크롤 속도 도 조절 할 수 있습니다.
+[List](#List)
 
-조금만 움직여도 스크롤 을 많이 하도록 하여 손가락의 피로도를 줄일 수 있습니다.
+---
 
-[![스크롤 속도 조절 기능](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+## Repeat playback used for memorization
 
-[목록으로 돌아가기](#목록)
+	This is a repeat play function.
+	
+	Learn how to use the video. If you have a part you need to memorize later, try using this repeat function.
+	
+	Listening while writing and speaking while writing is the best memorization method, but you have to listen only on the subway or bus.
+
+[![Repeat playback used for memorization](https://img.youtube.com/vi/WeDCFCtyANQ/0.jpg)](https://youtube.com/shorts/WeDCFCtyANQ?feature=share)
+
+[List](#List)
+
+---
+
+## Automatically open next file
+
+	When you reach the end of a file, it automatically opens the next file for viewing or listening.
+
+[![Automatically open next file](https://img.youtube.com/vi/l-uuXucfz9A/0.jpg)](https://youtube.com/shorts/l-uuXucfz9A?feature=share)
+
+[List](#List)
+
+---
+
+## Keep Last Line
+
+	This function keeps the last line as the first line when turning pages.
+
+[![Keep Last Line](https://img.youtube.com/vi/SKpYRFG5swQ/0.jpg)](https://youtube.com/shorts/SKpYRFG5swQ?feature=share)
+
+[List](#List)
+
+---
+
+## Translation function
+
+	This is a translation function.
+	
+	You can use translation by activating the translation function and designating the start and end languages.
+	
+	Local translation uses Google machine learning to translate.
+	
+	Web translation uses a browser. If possible, a virtual browser is opened to extract the translation result, but in the case of translation sites that do not do that, the translation result is displayed in the web browser.
+
+[![Translation function](https://img.youtube.com/vi/_b7O1Dnue0E/0.jpg)](https://youtube.com/shorts/_b7O1Dnue0E?feature=share)
+
+[List](#List)
+
+---
+
+## Scroll speed control function
+
+	Scroll speed control function.
+	
+	You can turn the scrolling feature on or off.
+	
+	You can also adjust the scrolling speed.
+	
+	Even a small movement can reduce finger fatigue by forcing you to scroll a lot.
+
+[![Scroll speed control function](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
