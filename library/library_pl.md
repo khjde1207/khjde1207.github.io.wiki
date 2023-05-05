@@ -306,8 +306,6 @@
 	
 	W Koreii?!,!? Z rzędu nie piszemy znaków pytań i wykrzykników.
 	
-	Z mojego doświadczenia wynika, że ​​często spotykałem się, kiedy patrzyłem na Japonię.
-	
 	Początek zdania jest napisany jako metoda pisania, która nie jest w Korei.
 	
 	Jest to funkcja, która sprawdza zdania, które nie powinny być używane jak wyżej, wagi i odpowiednio oblicza wyniki.
@@ -318,7 +316,7 @@
 	
 	Nazywam tę funkcję mojej mojej.
 	
-	Napisałem to jednak jako inspektor zdań TTS, ponieważ byłoby to przeklinanie z recenzją.
+	Jednak w aplikacji zapisaliśmy tester zdań TTS, aby został oczyszczony.
 	
 	Ta funkcja jest ograniczona do koreańskiego, więc funkcja ta jest aktywowana tylko wtedy, gdy jest ustawiona w języku koreańskim.
 

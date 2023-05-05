@@ -306,8 +306,6 @@
 	
 	Na korejskom?!,!? Ne pišemo upitnike i uzvikne oznake zaredom.
 	
-	Prema svom iskustvu, mislim da sam se često susreo kad sam gledao Japan.
-	
 	Početak rečenice napisan je kao način pisanja koja nije u Koreji.
 	
 	To je funkcija koja provjerava rečenice koje se ne bi trebale koristiti kao gore, utega i izračunava rezultate u skladu s tim.
@@ -318,7 +316,7 @@
 	
 	Ja zovem ovu svoju funkciju svoje.
 	
-	Međutim, napisao sam ga kao inspektor TTS -a jer bi se zakleo u pregled.
+	Međutim, u aplikaciji smo zapisali ispitivač rečenica TTS -a kako bi se pročistili.
 	
 	Ova je funkcija ograničena na korejsku, pa se ova funkcija aktivira samo ako je postavljena na korejskom.
 

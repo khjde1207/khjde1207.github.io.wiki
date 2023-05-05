@@ -306,8 +306,6 @@
 	
 	Em coreano?!,!? Não escrevemos pontos de interrogação e exclamação seguidos.
 	
-	Na minha experiência, acho que era frequentemente encontrado quando estava olhando para o Japão.
-	
 	O início da frase é escrito como um método de escrita que não está na Coréia.
 	
 	É uma função que verifica as frases que não devem ser usadas como acima, pesos e calcula as pontuações de acordo.
@@ -318,7 +316,7 @@
 	
 	Eu chamo essa função da minha minha.
 	
-	No entanto, escrevi isso como um inspetor de sentença TTS, porque seria xingar com uma revisão.
+	No entanto, no aplicativo, escrevemos o testador de sentenças TTS para ser purificado.
 	
 	Essa função é limitada a coreano, portanto, essa função é ativada apenas se estiver definida em coreano.
 

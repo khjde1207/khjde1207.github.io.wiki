@@ -306,8 +306,6 @@
 	
 	NgesiKorea?!,!? Asibhali amamaki emibuzo kanye namamaki wokubabaza ngokulandelana.
 	
-	Kokuhlangenwe nakho kwami, ngicabanga ukuthi ngangivame ukuhlangana nalokhu ngibheka eJapan.
-	
 	Ukuqala komusho kubhaliwe njengendlela yokubhala okungekhona eKorea.
 	
 	Kungumsebenzi ohlola imisho engafanele isetshenziswe njengenhla, izinsimbi, futhi ibala izikolo ngokufanele.
@@ -318,7 +316,7 @@
 	
 	Ngibiza lo msebenzi wemayini yami.
 	
-	Kodwa-ke, ngabhala njengomhloli wemisho ye-TTS ngoba kuzofunga ngokubuyekezwa.
+	Kodwa-ke, kuhlelo lokusebenza, sabhala phansi umhloli wemisho we-TTS ahlanze.
 	
 	Lo msebenzi ukhawulelwe ku-KORAN, ngakho-ke lo msebenzi usebenze kuphela uma kusethwe eKorea.
 

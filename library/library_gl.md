@@ -306,8 +306,6 @@
 	
 	En coreano?!,!? Non escribimos signos de interrogación e marcas de exclamación seguidas.
 	
-	Na miña experiencia, creo que a miúdo atopábame cando miraba a Xapón.
-	
 	O inicio da frase está escrito como un método de escritura que non está en Corea.
 	
 	É unha función que comproba as frases que non se deben usar como anteriormente, pesos e calcula as puntuacións en consecuencia.
@@ -318,7 +316,7 @@
 	
 	Chamo a esta función miña.
 	
-	Non obstante, escribino como inspector de frases TTS porque sería xurar cunha revisión.
+	Non obstante, na aplicación, escribimos o probador de frases TTS para ser purificado.
 	
 	Esta función está limitada a coreana, polo que esta función só se activa se está configurada en coreano.
 

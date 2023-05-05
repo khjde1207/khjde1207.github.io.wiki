@@ -306,8 +306,6 @@
 	
 	În coreeană?!,!? Nu scriem semne de întrebare și semne de exclamare la rând.
 	
-	În experiența mea, cred că am fost adesea întâlnit când mă uitam la Japonia.
-	
 	Începutul propoziției este scris ca o metodă de scriere care nu este în Coreea.
 	
 	Este o funcție care verifică propozițiile care nu trebuie utilizate ca mai sus, greutăți și calculează scorurile în consecință.
@@ -318,7 +316,7 @@
 	
 	Numesc această funcție a mea a mea.
 	
-	Cu toate acestea, am scris -o ca inspector de propoziții TTS, deoarece ar fi înjurat cu o recenzie.
+	Cu toate acestea, în aplicație, am notat testerul de propoziție TTS pentru a fi purificat.
 	
 	Această funcție este limitată la coreeană, deci această funcție este activată numai dacă este setată în coreeană.
 

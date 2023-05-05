@@ -306,8 +306,6 @@
 	
 	V korejštině?!,!? V řadě nepíšeme otazníky a vykřičníky.
 	
-	Podle mé zkušenosti si myslím, že jsem se často setkal, když jsem se díval na Japonsko.
-	
 	Začátek věty je psán jako metoda psaní, která není v Koreji.
 	
 	Je to funkce, která kontroluje věty, které by se neměly používat výše, váhy a podle toho vypočítá skóre.
@@ -318,7 +316,7 @@
 	
 	Nazývám tuto funkci mého mého.
 	
-	Napsal jsem to však jako inspektor TTS věty, protože by to přísahalo s recenzí.
+	V aplikaci jsme však napsali tester TTS věty, který má být očištěn.
 	
 	Tato funkce je omezena na korejštinu, takže tato funkce je aktivována, pouze pokud je nastavena v korejštině.
 

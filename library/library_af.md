@@ -306,8 +306,6 @@
 	
 	In Koreaans?!,!? Ons skryf nie vraagtekens en uitroeptekens in 'n ry nie.
 	
-	Volgens my ervaring dink ek dat ek gereeld teëgekom het toe ek na Japan gekyk het.
-	
 	Die begin van die sin word geskryf as 'n skryfmetode wat nie in Korea is nie.
 	
 	Dit is 'n funksie wat die sinne kontroleer wat nie soos hierbo gebruik moet word nie, gewigte en die tellings dienooreenkomstig bereken.
@@ -318,7 +316,7 @@
 	
 	Ek noem hierdie funksie van myne.
 	
-	Ek het dit egter as 'n TTS -sininspekteur geskryf omdat dit met 'n resensie sou sweer.
+	In die app het ons egter die TTS -sintoetser neergeskryf om gesuiwer te word.
 	
 	Hierdie funksie is beperk tot Koreaans, dus word hierdie funksie slegs geaktiveer as dit in Koreaans gestel is.
 

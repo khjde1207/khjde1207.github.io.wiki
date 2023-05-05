@@ -306,8 +306,6 @@
 	
 	På koreansk?!,!? Vi skriver ikke spørsmålstegn og utropstegn på rad.
 	
-	Etter min erfaring tror jeg at jeg ofte ble møtt da jeg så på Japan.
-	
 	Starten på setningen er skrevet som en skrivemetode som ikke er i Korea.
 	
 	Det er en funksjon som sjekker setningene som ikke skal brukes som ovenfor, vekter og beregner score deretter.
@@ -318,7 +316,7 @@
 	
 	Jeg kaller denne funksjonen til min min.
 	
-	Imidlertid skrev jeg det som en TTS -setningsinspektør fordi det ville sverge med en anmeldelse.
+	I appen skrev vi imidlertid ned TTS -setningstesteren for å bli renset.
 	
 	Denne funksjonen er begrenset til koreansk, så denne funksjonen aktiveres bare hvis den er satt på koreansk.
 

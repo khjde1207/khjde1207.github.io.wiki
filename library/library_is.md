@@ -306,8 +306,6 @@
 	
 	Á kóresku?!,!? Við skrifum ekki spurningarmerki og upphrópunarmerki í röð.
 	
-	Að mínu mati held ég að ég hafi oft fundist þegar ég var að horfa á Japan.
-	
 	Upphaf setningarinnar er skrifað sem ritaðferð sem er ekki í Kóreu.
 	
 	Það er aðgerð sem athugar setningarnar sem ekki ætti að nota eins og hér að ofan, lóð og reiknar stigin í samræmi við það.
@@ -318,7 +316,7 @@
 	
 	Ég kalla þessa aðgerð mín.
 	
-	Ég skrifaði það hins vegar sem eftirlitsmann TTS setningar vegna þess að það væri sverði með endurskoðun.
+	Í forritinu skrifuðum við hins vegar niður TTS setningarprófara til að hreinsa.
 	
 	Þessi aðgerð er takmörkuð við kóresku, þannig að þessi aðgerð er aðeins virkjuð ef hún er stillt á kóresku.
 

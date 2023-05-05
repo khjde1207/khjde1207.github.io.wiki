@@ -306,8 +306,6 @@
 	
 	In Korea?!,!? We schrijven geen vraagtekens en uitroeptekeningen op een rij.
 	
-	Naar mijn ervaring denk ik dat ik vaak tegenkwam toen ik naar Japan keek.
-	
 	Het begin van de zin is geschreven als een schrijfmethode die niet in Korea is.
 	
 	Het is een functie die de zinnen controleert die niet moeten worden gebruikt zoals hierboven, gewichten en de scores dienovereenkomstig berekent.
@@ -318,7 +316,7 @@
 	
 	Ik noem deze functie van mij de mijne.
 	
-	Ik schreef het echter als een TTS -zininspecteur omdat het met een recensie zou vloeken.
+	In de app hebben we echter de TTS -zinsetester opgeschreven om te worden gezuiverd.
 	
 	Deze functie is beperkt tot Koreaans, dus deze functie wordt alleen geactiveerd als deze in het Koreaans wordt ingesteld.
 

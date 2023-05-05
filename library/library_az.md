@@ -306,8 +306,6 @@
 	
 	Koreyada?!,!? Bir sıra sual işarələri və nida işarələri yazmırıq.
 	
-	Təcrübəmdə, düşünürəm ki, Yaponiyaya baxanda tez-tez rastlaşdım.
-	
 	Cümlənin başlanğıcı Koreyada olmayan bir yazı üsulu kimi yazılmışdır.
 	
 	Yuxarıda, çəkilər kimi istifadə edilməməli və müvafiq olaraq balları hesablamayan cümlələri yoxlayan bir funksiya.
@@ -318,7 +316,7 @@
 	
 	Bu funksiyanı mina mina adlandırıram.
 	
-	Bununla birlikdə, bir TTS cümlə müfəttişi olaraq yazdım, çünki bu, bir araşdırma ilə and içəcək.
+	Bununla birlikdə, tətbiqdə TTS cümlə sınağını təmizlənməsini yazdıq.
 	
 	Bu funksiya Koreyalı ilə məhdudlaşır, buna görə də bu funksiya yalnız Koreyada qurulsa aktivdir.
 

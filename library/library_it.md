@@ -306,8 +306,6 @@
 	
 	In coreano?!,!? Non scriviamo punti interrogativi e segni esclamativi di seguito.
 	
-	Nella mia esperienza, penso di aver spesso incontrato quando guardavo il Giappone.
-	
 	L'inizio della frase è scritto come un metodo di scrittura che non è in Corea.
 	
 	È una funzione che controlla le frasi che non dovrebbero essere utilizzate come sopra, pesi e calcola i punteggi di conseguenza.
@@ -318,7 +316,7 @@
 	
 	Chiamo questa mia funzione la mia.
 	
-	Tuttavia, l'ho scritto come ispettore della frase TTS perché avrebbe giurato con una recensione.
+	Tuttavia, nell'app, abbiamo scritto il tester della frase TTS per essere purificato.
 	
 	Questa funzione è limitata al coreano, quindi questa funzione è attivata solo se è impostata in coreano.
 

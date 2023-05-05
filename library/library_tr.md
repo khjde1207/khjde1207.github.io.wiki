@@ -306,8 +306,6 @@
 	
 	Korece'de?!,!? Arka arkaya soru işaretleri ve ünlem işaretleri yazmıyoruz.
 	
-	Deneyimlerime göre, Japonya'ya bakarken sıklıkla karşılaştım.
-	
 	Cümlenin başlangıcı Kore'de olmayan bir yazma yöntemi olarak yazılmıştır.
 	
 	Yukarıdaki gibi kullanılmaması gereken cümleleri kontrol eden, ağırlıklar ve puanları buna göre hesaplayan bir işlevdir.
@@ -318,7 +316,7 @@
 	
 	Benimkine bu işlev diyorum.
 	
-	Ancak, bir inceleme ile küfür edeceği için bir TTS cümle müfettişi olarak yazdım.
+	Ancak, uygulamada, saflaştırılacak TTS cümle test cihazını yazdık.
 	
 	Bu işlev Korece ile sınırlıdır, bu nedenle bu işlev sadece Korece ayarlanmışsa etkinleştirilir.
 

@@ -306,8 +306,6 @@
 	
 	Katika Kikorea?!,!? Hatuandika alama za swali na alama za mshangao mfululizo.
 	
-	Katika uzoefu wangu, nadhani mara nyingi nilikutana na wakati nilikuwa nikitazama Japan.
-	
 	Mwanzo wa sentensi umeandikwa kama njia ya uandishi ambayo haiko Korea.
 	
 	Ni kazi ambayo huangalia sentensi ambazo hazipaswi kutumiwa kama hapo juu, uzani, na kuhesabu alama ipasavyo.
@@ -318,7 +316,7 @@
 	
 	Ninaita kazi yangu yangu.
 	
-	Walakini, niliandika kama mhakiki wa sentensi ya TTS kwa sababu ingekuwa inaapa na ukaguzi.
+	Walakini, katika programu, tuliandika tester ya sentensi ya TTS ili kusafishwa.
 	
 	Kazi hii ni mdogo kwa Kikorea, kwa hivyo kazi hii imeamilishwa tu ikiwa imewekwa katika Kikorea.
 

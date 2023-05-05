@@ -306,8 +306,6 @@
 	
 	Sa Korean?!,!? Hindi kami nagsusulat ng mga marka ng tanong at mga marka ng exclaim nang sunud -sunod.
 	
-	Sa aking karanasan, sa palagay ko ay madalas akong nakatagpo kapag nakatingin ako sa Japan.
-	
 	Ang pagsisimula ng pangungusap ay nakasulat bilang isang paraan ng pagsulat na wala sa Korea.
 	
 	Ito ay isang function na sinusuri ang mga pangungusap na hindi dapat gamitin tulad ng nasa itaas, timbang, at kinakalkula ang mga marka nang naaayon.
@@ -318,7 +316,7 @@
 	
 	Tinatawag ko ang pagpapaandar na ito ng minahan ko.
 	
-	Gayunpaman, isinulat ko ito bilang isang inspektor ng pangungusap ng TTS dahil ito ay manumpa sa isang pagsusuri.
+	Gayunpaman, sa app, isinulat namin ang TTS Sentence Tester upang malinis.
 	
 	Ang pagpapaandar na ito ay limitado sa Korean, kaya ang pagpapaandar na ito ay isinaaktibo lamang kung nakatakda ito sa Korean.
 

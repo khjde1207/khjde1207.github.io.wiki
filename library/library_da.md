@@ -306,8 +306,6 @@
 	
 	På koreansk?!,!? Vi skriver ikke spørgsmålstegn og udråbstegn i træk.
 	
-	Efter min erfaring tror jeg, at jeg ofte blev stødt på, da jeg kiggede på Japan.
-	
 	Starten af ​​sætningen er skrevet som en skrivemetode, der ikke er i Korea.
 	
 	Det er en funktion, der kontrollerer de sætninger, der ikke bør bruges som ovenfor, vægte og beregner scoringerne i overensstemmelse hermed.
@@ -318,7 +316,7 @@
 	
 	Jeg kalder denne funktion af min.
 	
-	Dog skrev jeg det som en TTS -sætningsinspektør, fordi den ville sværge med en anmeldelse.
+	I appen skrev vi imidlertid TTS -sætningstesteren, der skal renses.
 	
 	Denne funktion er begrænset til koreansk, så denne funktion aktiveres kun, hvis den er indstillet på koreansk.
 

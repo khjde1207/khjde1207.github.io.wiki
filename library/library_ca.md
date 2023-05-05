@@ -306,8 +306,6 @@
 	
 	En coreà?!!?? No escrivim signes de preguntes i marques d’exclamació seguides.
 	
-	Segons la meva experiència, crec que sovint em van trobar quan mirava el Japó.
-	
 	L’inici de l’oració s’escriu com un mètode d’escriptura que no es troba a Corea.
 	
 	És una funció que comprova les frases que no s’han d’utilitzar com anteriorment, pesos i calcula les puntuacions en conseqüència.
@@ -318,7 +316,7 @@
 	
 	Jo anomeno aquesta funció meva.
 	
-	Tot i això, ho vaig escriure com a inspector de frases TTS perquè es juraria amb una revisió.
+	Tot i això, a l’aplicació, vam escriure el tester de frases TTS per purificar -se.
 	
 	Aquesta funció està limitada al coreà, de manera que aquesta funció només s’activa si s’estableix en coreà.
 

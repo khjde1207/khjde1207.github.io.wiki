@@ -306,8 +306,6 @@
 	
 	På koreanska?!,!? Vi skriver inte frågetecken och utropstecken i rad.
 	
-	Enligt min erfarenhet tror jag att jag ofta möttes när jag tittade på Japan.
-	
 	Starten på meningen är skriven som en skrivmetod som inte finns i Korea.
 	
 	Det är en funktion som kontrollerar meningarna som inte bör användas som ovan, vikter och beräknar poängen i enlighet därmed.
@@ -318,7 +316,7 @@
 	
 	Jag kallar den här funktionen av min gruva.
 	
-	Men jag skrev det som en TTS -meningsinspektör eftersom det skulle svära med en recension.
+	Men i appen skrev vi ner TTS -meningsstestaren som skulle renas.
 	
 	Denna funktion är begränsad till koreanska, så denna funktion aktiveras endast om den är inställd på koreanska.
 

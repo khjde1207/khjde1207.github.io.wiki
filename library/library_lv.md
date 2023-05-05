@@ -306,8 +306,6 @@
 	
 	Korejiešu valodā?!,!? Mēs nerakstām jautājumu zīmes un izsaukuma zīmes pēc kārtas.
 	
-	Pēc savas pieredzes es domāju, ka, skatoties uz Japānu, mani bieži sastapa.
-	
 	Teikuma sākums ir uzrakstīts kā rakstīšanas metode, kas neatrodas Korejā.
 	
 	Tā ir funkcija, kas pārbauda teikumus, kurus nevajadzētu izmantot, kā minēts iepriekš, svarus un attiecīgi aprēķina rezultātus.
@@ -318,7 +316,7 @@
 	
 	Es saucu šo raktuves funkciju.
 	
-	Tomēr es to uzrakstīju kā TTS teikuma inspektoru, jo tas zvēru ar pārskatu.
+	Tomēr lietotnē mēs pierakstījām TTS teikuma testeri, lai to attīrītu.
 	
 	Šī funkcija ir ierobežota ar korejiešu valodu, tāpēc šī funkcija tiek aktivizēta tikai tad, ja tā ir iestatīta korejiešu valodā.
 

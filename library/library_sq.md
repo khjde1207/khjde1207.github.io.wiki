@@ -306,8 +306,6 @@
 	
 	Në Koreane?!,!? Ne nuk shkruajmë pikëpyetje dhe shenja të thirrjeve në një rresht.
 	
-	Në përvojën time, unë mendoj se jam hasur shpesh kur shikoja Japoninë.
-	
 	Fillimi i fjalisë është shkruar si një metodë shkrimi që nuk është në Kore.
 	
 	Shtë një funksion që kontrollon fjalitë që nuk duhet të përdoren si më lart, peshat dhe llogarit rezultatet në përputhje me rrethanat.
@@ -318,7 +316,7 @@
 	
 	Unë e quaj këtë funksion tim tim.
 	
-	Sidoqoftë, unë e shkrova atë si një inspektor fjali TTS sepse do të betohej për një përmbledhje.
+	Sidoqoftë, në aplikacion, ne kemi shkruar Testerin e fjalisë TTS për t'u pastruar.
 	
 	Ky funksion është i kufizuar në Koreane, kështu që ky funksion aktivizohet vetëm nëse është vendosur në Kore.
 

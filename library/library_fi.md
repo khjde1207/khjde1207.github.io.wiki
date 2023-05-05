@@ -306,8 +306,6 @@
 	
 	Koreassa? !,!? Emme kirjoita kysymysmerkkejä ja huutomerkkejä peräkkäin.
 	
-	Kokemukseni mukaan luulen, että tapasin usein katsellessani Japania.
-	
 	Lauseen alku on kirjoitettu kirjoitusmenetelmänä, joka ei ole Koreassa.
 	
 	Se on funktio, joka tarkistaa lauseet, joita ei pidä käyttää kuten yllä, painot ja laskee pisteet vastaavasti.
@@ -318,7 +316,7 @@
 	
 	Kutsun tätä minun tehtäväni.
 	
-	Kirjoitin sen kuitenkin TTS -lausetarkastajana, koska se vannoo arvostelun avulla.
+	Kuitenkin sovelluksessa kirjoitimme TTS -lauseen testaajan puhdistettavaksi.
 	
 	Tämä toiminto on rajoitettu koreaksi, joten tämä toiminto aktivoituu vain, jos se asetetaan koreaksi.
 

@@ -306,8 +306,6 @@
 	
 	En coréen?!,!? Nous n'écrivons pas de points d'interrogation et de marques d'exclamation d'affilée.
 	
-	D'après mon expérience, je pense que j'ai souvent été rencontré lorsque je regardais le Japon.
-	
 	Le début de la phrase est écrit comme une méthode d'écriture qui n'est pas en Corée.
 	
 	Il s'agit d'une fonction qui vérifie les phrases qui ne doivent pas être utilisées comme ci-dessus, pondérations et calcule les scores en conséquence.
@@ -318,7 +316,7 @@
 	
 	J'appelle cette fonction à moi.
 	
-	Cependant, je l'ai écrit en tant qu'inspecteur de la phrase TTS car il serait jurant avec une critique.
+	Cependant, dans l'application, nous avons noté le testeur de phrase TTS pour être purifié.
 	
 	Cette fonction est limitée au coréen, donc cette fonction n'est activée que si elle est définie en coréen.
 

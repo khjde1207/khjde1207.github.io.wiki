@@ -306,8 +306,6 @@
 	
 	Koreako?!,!? Ez dugu galdera-markak eta harridura markak errenkadan idazten.
 	
-	Nire esperientzian, Japoniara begira nengoela uste nuen askotan topatu nintzela uste dut.
-	
 	Esaldiaren hasiera Korean ez dagoen idazketa metodo gisa idatzita dago.
 	
 	Aurreko moduan erabili behar ez diren esaldiak egiaztatzen dituen funtzioa da, eta horren arabera puntuazioak kalkulatzen ditu.
@@ -318,7 +316,7 @@
 	
 	Nere meategiaren funtzio honi deitzen diot.
 	
-	Hala ere, TTS esaldi inspektore gisa idatzi nuen berrikuspen batekin zin egingo zuelako.
+	Hala ere, aplikazioan, TTS esaldi probatzailea araztu nahi genuen.
 	
 	Funtzio hau koreera mugatuta dago eta, beraz, funtzio hau koreera ezarrita badago bakarrik aktibatzen da.
 

@@ -306,8 +306,6 @@
 	
 	Tại Hàn Quốc?!,!? Chúng tôi không viết dấu câu hỏi và dấu chấm than liên tiếp.
 	
-	Theo kinh nghiệm của tôi, tôi nghĩ rằng tôi thường gặp khi tôi đang nhìn vào Nhật Bản.
-	
 	Sự khởi đầu của câu được viết như một phương pháp viết không phải ở Hàn Quốc.
 	
 	Đó là một chức năng kiểm tra các câu không nên được sử dụng như trên, trọng số và tính toán điểm số cho phù hợp.
@@ -318,7 +316,7 @@
 	
 	Tôi gọi chức năng này của tôi.
 	
-	Tuy nhiên, tôi đã viết nó như một thanh tra câu TTS vì nó sẽ chửi thề với một đánh giá.
+	Tuy nhiên, trong ứng dụng, chúng tôi đã viết ra người kiểm tra câu TTS để được tinh chế.
 	
 	Chức năng này được giới hạn ở Hàn Quốc, vì vậy chức năng này chỉ được kích hoạt nếu nó được đặt bằng tiếng Hàn.
 

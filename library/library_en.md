@@ -306,8 +306,6 @@
 	
 	In Korean?!,!? We do not write question marks and exclamation marks in a row.
 	
-	In my experience, I think I was often encountered when I was looking at Japan.
-	
 	The start of the sentence is written as a writing method that is not in Korea.
 	
 	It is a function that checks the sentences that should not be used as above, weights, and calculates the scores accordingly.
@@ -318,7 +316,7 @@
 	
 	I call this function of mine mine.
 	
-	However, I wrote it as a TTS sentence inspector because it would be swearing with a review.
+	However, in the app, we wrote down the TTS sentence tester to be purified.
 	
 	This function is limited to Korean, so this function is activated only if it is set in Korean.
 

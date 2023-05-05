@@ -306,8 +306,6 @@
 	
 	Korea keeles?!,!? Me ei kirjuta küsimärke ja hüüumärke järjest.
 	
-	Oma kogemuste kohaselt arvasin, et mind Jaapani vaatamisel sattusin sageli.
-	
 	Lause algus on kirjutatud kirjutamismeetodina, mida Koreas pole.
 	
 	See on funktsioon, mis kontrollib lauseid, mida ei tohiks kasutada nagu ülalpool, kaal, ja arvutab hinded vastavalt.
@@ -318,7 +316,7 @@
 	
 	Ma nimetan seda minu oma funktsiooni.
 	
-	Kirjutasin selle siiski TTS -i lauseinspektorina, kuna see vannub ülevaatega.
+	Kuid rakenduses kirjutasime TTS -i lause testija üles puhastama.
 	
 	See funktsioon on piiratud koreaga, seega aktiveeritakse see funktsioon ainult siis, kui see on seatud korea keeles.
 

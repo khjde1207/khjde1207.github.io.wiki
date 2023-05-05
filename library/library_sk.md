@@ -306,8 +306,6 @@
 	
 	V kórejčine?!,!? Nepíšeme otázniky a výkričníky v rade.
 	
-	Podľa mojej skúsenosti si myslím, že som sa často stretol, keď som sa pozeral na Japonsko.
-	
 	Začiatok vety je napísaný ako metóda písania, ktorá nie je v Kórei.
 	
 	Je to funkcia, ktorá kontroluje vety, ktoré by sa nemali používať ako vyššie, váhy a podľa toho vypočíta skóre.
@@ -318,7 +316,7 @@
 	
 	Túto funkciu mojej funkcie nazývam.
 	
-	Napísal som to však ako inšpektor TTS vety, pretože by to bolo prisahajúce na preskúmanie.
+	V aplikácii sme však napísali tester TTS, ktorý sa má vyčistiť.
 	
 	Táto funkcia je obmedzená na kórejčinu, takže táto funkcia je aktivovaná iba v prípade, že je nastavená v kórejčine.
 

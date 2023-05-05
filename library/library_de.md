@@ -306,8 +306,6 @@
 	
 	In Koreanisch?!,!? Wir schreiben keine Fragen und Ausrufezeichen hintereinander.
 	
-	Nach meiner Erfahrung glaube ich, dass ich oft angetroffen wurde, als ich Japan ansah.
-	
 	Der Beginn des Satzes wird als Schreibmethode geschrieben, die nicht in Korea ist.
 	
 	Es ist eine Funktion, die die Sätze überprüft, die nicht wie oben verwendet werden sollten, Gewichte und die Bewertungen entsprechend berechnet werden.
@@ -318,7 +316,7 @@
 	
 	Ich nenne diese Funktion meiner Mine.
 	
-	Ich habe es jedoch als TTS -Satzinspektor geschrieben, weil es mit einer Bewertung schwören würde.
+	In der App haben wir den TTS -Satzentester jedoch aufgeschrieben, um zu reinigen.
 	
 	Diese Funktion ist auf Koreanisch beschränkt, daher wird diese Funktion nur dann aktiviert, wenn sie auf Koreanisch eingestellt ist.
 

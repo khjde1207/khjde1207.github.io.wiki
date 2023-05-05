@@ -306,8 +306,6 @@
 	
 	¡¿En coreano?!,!? No escribimos signos de interrogación y marcos de exclamación seguidos.
 	
-	En mi experiencia, creo que a menudo me encontraban cuando estaba mirando a Japón.
-	
 	El inicio de la oración se escribe como un método de escritura que no está en Corea.
 	
 	Es una función que verifica las oraciones que no deben usarse como anteriormente, pesos y calcula los puntajes en consecuencia.
@@ -318,7 +316,7 @@
 	
 	Yo llamo a esta función mía.
 	
-	Sin embargo, lo escribí como inspector de oraciones TTS porque estaría maldeciendo con una revisión.
+	Sin embargo, en la aplicación, escribimos el probador de oraciones TTS para ser purificado.
 	
 	Esta función se limita a coreano, por lo que esta función se activa solo si se establece en coreano.
 

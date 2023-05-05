@@ -306,8 +306,6 @@
 	
 	Di Korea?!,!? Kami tidak menulis tanda soalan dan tanda seru berturut -turut.
 	
-	Dalam pengalaman saya, saya fikir saya sering ditemui ketika saya melihat Jepun.
-	
 	Permulaan ayat itu ditulis sebagai kaedah penulisan yang tidak di Korea.
 	
 	Ia adalah fungsi yang memeriksa ayat -ayat yang tidak boleh digunakan seperti di atas, berat, dan mengira skor dengan sewajarnya.
@@ -318,7 +316,7 @@
 	
 	Saya memanggil fungsi saya ini.
 	
-	Walau bagaimanapun, saya menulisnya sebagai pemeriksa hukuman TTS kerana ia akan bersumpah dengan semakan.
+	Walau bagaimanapun, dalam aplikasinya, kami menulis penguji kalimat TTS untuk disucikan.
 	
 	Fungsi ini terhad kepada Korea, jadi fungsi ini diaktifkan hanya jika ia ditetapkan dalam bahasa Korea.
 

@@ -306,8 +306,6 @@
 	
 	Koreai?!,!? Nem írunk kérdőjeleket és felkiáltójeleket egymás után.
 	
-	Tapasztalataim szerint azt hiszem, gyakran találkoztam, amikor Japánra néztem.
-	
 	A mondat kezdetét írási módszerként írják, amely nem Koreában található.
 	
 	Ez egy olyan funkció, amely ellenőrzi a mondatokat, amelyeket nem szabad a fentiek szerint használni, a súlyokat, és ennek megfelelően kiszámítja a pontszámokat.
@@ -318,7 +316,7 @@
 	
 	Az enyém ezt a funkcióját hívom.
 	
-	Ugyanakkor TTS mondat -ellenőrként írtam, mert ez egy áttekintéssel esküszik.
+	Az alkalmazásban azonban leírtuk a TTS mondat -teszter tisztítását.
 	
 	Ez a funkció a koreaira korlátozódik, tehát ez a funkció csak akkor aktiválódik, ha koreai nyelven van beállítva.
 

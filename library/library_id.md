@@ -306,8 +306,6 @@
 	
 	Dalam bahasa Korea?!,? Kami tidak menulis tanda tanya dan tanda seru berturut -turut.
 	
-	Dalam pengalaman saya, saya pikir saya sering ditemui ketika saya melihat Jepang.
-	
 	Awal kalimat ditulis sebagai metode penulisan yang tidak ada di Korea.
 	
 	Ini adalah fungsi yang memeriksa kalimat yang tidak boleh digunakan seperti di atas, bobot, dan menghitung skor yang sesuai.
@@ -318,7 +316,7 @@
 	
 	Saya menyebut fungsi milik saya ini.
 	
-	Namun, saya menulisnya sebagai inspektur kalimat TTS karena akan bersumpah dengan ulasan.
+	Namun, di aplikasi, kami menuliskan TTS Sanktence Tester untuk dimurnikan.
 	
 	Fungsi ini terbatas pada bahasa Korea, sehingga fungsi ini diaktifkan hanya jika diatur dalam bahasa Korea.
 

@@ -306,8 +306,6 @@
 	
 	Korėjiečių kalba?!,!? Mes nerašome klausimų ženklų ir šauktukų iš eilės.
 	
-	Remdamasis savo patirtimi, manau, kad dažnai susidūriau, kai žiūrėjau į Japoniją.
-	
 	Sakinio pradžia parašyta kaip rašymo metodas, kuris nėra Korėjoje.
 	
 	Tai funkcija, kuri patikrina sakinius, kurie neturėtų būti naudojami kaip aukščiau, svoriai, ir atitinkamai apskaičiuoja balus.
@@ -318,7 +316,7 @@
 	
 	Aš vadinu šią mano funkciją.
 	
-	Tačiau aš tai parašiau kaip TTS sakinio inspektorių, nes tai prisiektų su peržiūra.
+	Tačiau programoje mes užsirašėme TTS sakinio testerį, kad būtų išvalytas.
 	
 	Ši funkcija apsiriboja korėjiečių kalba, todėl ši funkcija suaktyvinama tik tuo atveju, jei ji nustatyta korėjiečių kalba.
 

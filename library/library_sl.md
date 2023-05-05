@@ -306,8 +306,6 @@
 	
 	V korejščini?!,!? Ne pišemo vprašanj in klicajev v vrsti.
 	
-	Po mojih izkušnjah mislim, da sem se pogosto srečal, ko sem gledal na Japonsko.
-	
 	Začetek stavka je napisan kot metoda pisanja, ki ni v Koreji.
 	
 	To je funkcija, ki preverja stavke, ki jih ne bi smeli uporabljati kot zgoraj, uteži in ustrezno izračuna ocene.
@@ -318,7 +316,7 @@
 	
 	To funkcijo imenujem moja.
 	
-	Vendar sem ga napisal kot inšpektor za kazen TTS, ker bi s pregledom prisegal.
+	Vendar smo v aplikaciji zapisali preizkuševalec stavka TTS, da ga je treba očistiti.
 	
 	Ta funkcija je omejena na korejsko, zato je ta funkcija aktivirana le, če je nastavljena v korejščini.
 
