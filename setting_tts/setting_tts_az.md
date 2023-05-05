@@ -30,7 +30,7 @@
 	İOS səsini necə quraşdırmaq olar:
 	    İPhone Parametrləri-> Asan istifadə-> Məzmun Talk-> Voice-> Koreya
 	
-	Digər cihazların vəziyyətində, parametrlər versiyadan və ya şirkətin asılı olaraq dəyişir, buna görə "TTS" və "Oxu" axtararaq əlavə səsi yükləyin.
+	Digər qurğular halında, parametrlər versiyadan və ya şirkətin asılı olaraq dəyişir, buna görə "TTS" və "oxumaq" üçün əlavə səsi yükləyin.
 	
 	İnternet inşa edilmiş bir brauzerdir, brauzerdən asılı olaraq TTS parametrlərində bir məhdudiyyət var.
 
@@ -90,7 +90,7 @@
 
 ## TTS oynayarkən dəyişdirilmiş cümlə ekran funksiyası
 
-	Bu funksiya TTS ilə oynayarkən qəribə səslənən səsin və ya TTS-in özünü təyin etdiyini təsdiqləmək üçün əlavə olunur.
+	Bu funksiya, TTS ilə oynayarkən qəribə səslənən səsin özü və ya tts-i təyin edildiyini müəyyən etmək üçün əlavə bir xüsusiyyətdir.
 	
 	Bunu bir mekuklama funksiyası kimi düşünə bilərsiniz.
 	

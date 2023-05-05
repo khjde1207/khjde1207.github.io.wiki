@@ -30,7 +30,7 @@
 	Hvordan installere iOS -stemme:
 	    IPhone-innstillinger-> Enkel bruk-> Innholdssnakk-> Voice-> Korean
 	
-	Når det gjelder andre enheter, varierer innstillingene avhengig av versjonen eller selskapet, så vennligst last ned tilleggsstemmen ved å søke "TTS" og "Les".
+	Når det gjelder andre enheter, varierer innstillingene avhengig av versjon eller selskap, så vennligst last ned tilleggsstemmen ved å søke "TTS" og "Les".
 	
 	Siden nettet er en nettleserbygd funksjon, er det en begrensning i TTS -innstillinger avhengig av nettleseren.
 
@@ -90,7 +90,7 @@
 
 ## Endret setningsvisningsfunksjon når du spiller TTS
 
-	Denne funksjonen legges til for å bekrefte om stemmen som høres rart ut når du spiller med TTS er satt eller TTS selv.
+	Denne funksjonen er en tilleggsfunksjon for å avgjøre om stemmen som høres rart ut når du spiller med TTS er satt eller TTS selv.
 	
 	Du kan tenke på det som en feilsøkingsfunksjon.
 	

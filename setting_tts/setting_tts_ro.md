@@ -15,7 +15,7 @@
 
 [Interacțiune media](#Interacțiune-media)
 
-[Funcția de afișare a propoziției modificate atunci când se joacă TTS](#Funcția-de-afișare-a-propoziției-modificate-atunci-când-se-joacă-TTS)
+[Funcția de afișare a propoziției modificate la jocul TTS](#Funcția-de-afișare-a-propoziției-modificate-la-jocul-TTS)
 
 ---
 
@@ -30,7 +30,7 @@
 	Cum se instalează vocea iOS:
 	    Setări iPhone-> Utilizare ușoară-> Talk de conținut-> voce-> coreeană
 	
-	În cazul altor dispozitive, setările variază în funcție de versiune sau de companie, așa că vă rugăm să descărcați vocea suplimentară căutând „TTS” și „Citește”.
+	În cazul altor dispozitive, setările variază în funcție de versiune sau companie, așa că vă rugăm să descărcați vocea suplimentară căutând „TTS” și „Citește”.
 	
 	Deoarece Web -ul este o funcție construită de browser, există o limitare a setărilor TTS în funcție de browser.
 
@@ -88,9 +88,9 @@
 
 ---
 
-## Funcția de afișare a propoziției modificate atunci când se joacă TTS
+## Funcția de afișare a propoziției modificate la jocul TTS
 
-	Această funcție este adăugată pentru a confirma dacă vocea care sună ciudat atunci când se joacă cu TTS este setată sau TTS în sine.
+	Această funcție este o caracteristică suplimentară pentru a determina dacă vocea care sună ciudat atunci când se joacă cu TTS este setată sau TTS în sine.
 	
 	Puteți să vă gândiți la ea ca la o funcție de depanare.
 	

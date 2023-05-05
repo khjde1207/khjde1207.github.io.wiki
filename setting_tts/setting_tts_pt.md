@@ -15,7 +15,7 @@
 
 [Interação da mídia](#Interação-da-mídia)
 
-[Função de exibição da frase modificada ao reproduzir TTS](#Função-de-exibição-da-frase-modificada-ao-reproduzir-TTS)
+[Função de exibição de sentença modificada ao jogar TTS](#Função-de-exibição-de-sentença-modificada-ao-jogar-TTS)
 
 ---
 
@@ -30,7 +30,7 @@
 	Como instalar a voz do iOS:
 	    Configurações do iPhone-> Fácil Uso-> Conteúdo Talk-> Voz-> Coreano
 	
-	No caso de outros dispositivos, as configurações variam dependendo da versão ou da empresa, então faça o download da voz adicional pesquisando "TTS" e "Read".
+	No caso de outros dispositivos, as configurações variam dependendo da versão ou empresa; portanto, faça o download da voz adicional pesquisando "TTS" e "Read".
 	
 	Como a Web é uma função de navegador construída, há uma limitação nas configurações de TTS, dependendo do navegador.
 
@@ -88,9 +88,9 @@
 
 ---
 
-## Função de exibição da frase modificada ao reproduzir TTS
+## Função de exibição de sentença modificada ao jogar TTS
 
-	Essa função é adicionada para confirmar se a voz que soa estranha ao brincar com o TTS está definida ou o próprio TTS.
+	Essa função é um recurso adicional para determinar se a voz que soa estranha ao brincar com o TTS está definida ou o próprio TTS.
 	
 	Você pode pensar nisso como uma função de depuração.
 	

@@ -30,7 +30,7 @@
 	Jak nainstalovat hlas iOS:
 	    Nastavení iPhone-> Snadné použití-> Talk-> Voice-> Korean
 	
-	V případě jiných zařízení se nastavení liší v závislosti na verzi nebo společnosti, proto si prosím stáhněte další hlas vyhledáváním „TTS“ a „Číst“.
+	V případě jiných zařízení se nastavení liší v závislosti na verzi nebo společnosti, proto si prosím stáhněte další hlas vyhledáváním „TT“ a „Číst“.
 	
 	Vzhledem k tomu, že web je funkcí postaveného prohlížeče, existuje omezení v nastavení TTS v závislosti na prohlížeči.
 
@@ -90,7 +90,7 @@
 
 ## Modifikovaná funkce zobrazení věty při přehrávání TTS
 
-	Tato funkce je přidána k potvrzení, zda hlas, který zní divně při hraní s TTS, je nastaven nebo TTS samotný.
+	Tato funkce je další funkcí k určení, zda je hlas, který zní divně při hraní s TTS, nebo samotný TTS.
 	
 	Můžete to považovat za funkci ladění.
 	

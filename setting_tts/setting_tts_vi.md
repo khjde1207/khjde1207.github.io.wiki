@@ -1,5 +1,5 @@
 
-# Chức năng cài đặt TTS Viewer TTS của Trình xem TTS
+# Chức năng cài đặt TTS Viewer Tts Viewer TTS
 
 ## Danh sách
 
@@ -90,7 +90,7 @@
 
 ## Chức năng hiển thị câu được sửa đổi khi chơi TTS
 
-	Hàm này được thêm vào để xác nhận xem giọng nói nghe có vẻ lạ khi chơi với TTS được đặt hoặc TTS.
+	Chức năng này là một tính năng bổ sung để xác định xem giọng nói nghe có vẻ lạ khi chơi với TTS có được đặt hay TTS hay không.
 	
 	Bạn có thể nghĩ về nó như một chức năng gỡ lỗi.
 	

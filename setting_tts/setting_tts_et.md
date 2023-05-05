@@ -5,13 +5,13 @@
 
 ---
 
-[TTS -mootor, keel, hääle seadistamise funktsioon](#TTS--mootor,-keel,-hääle-seadistamise-funktsioon)
+[TTS mootor, keel, hääle seadistamise funktsioon](#TTS-mootor,-keel,-hääle-seadistamise-funktsioon)
 
 [Mängufunktsioon](#Mängufunktsioon)
 
 [Tekst, mis eristab lauseid.](#Tekst,-mis-eristab-lauseid.)
 
-[Korraga loetavate lausete arv](#Korraga-loetavate-lausete-arv)
+[Lugetavate lausete arv korraga](#Lugetavate-lausete-arv-korraga)
 
 [Meediasuhe](#Meediasuhe)
 
@@ -19,7 +19,7 @@
 
 ---
 
-## TTS -mootor, keel, hääle seadistamise funktsioon
+## TTS mootor, keel, hääle seadistamise funktsioon
 
 	Seaded -TTTS Seaded -Mootor, keel ja hääle sätted on võimalikud.
 	
@@ -30,7 +30,7 @@
 	Kuidas installida iOS Voice:
 	    IPhone Seaded-> Lihtne kasutamine-> Sisu Talk-> Voice-> Korea keeles
 	
-	Muude seadmete puhul varieeruvad sätted sõltuvalt versioonist või ettevõttest, nii et palun laadige lisahäält alla, otsides "TTS" ja "Loe".
+	Muude seadmete puhul varieeruvad seaded sõltuvalt versioonist või ettevõttest, nii et palun laadige lisahäält alla, otsides "TTS" ja "Loe".
 	
 	Kuna veeb on brauseri ehitatud funktsioon, on TTS -seadetes sõltuvalt brauserist piirang.
 
@@ -66,7 +66,7 @@
 
 ---
 
-## Korraga loetavate lausete arv
+## Lugetavate lausete arv korraga
 
 	See funktsioon on funktsioon kasutajatele, kellele ei meeldi puruneda.
 	
@@ -90,7 +90,7 @@
 
 ## Muudetud lause kuvamisfunktsioon TTS -i mängimisel
 
-	See funktsioon lisatakse, et kinnitada, kas hääl, mis kõlab TTS -iga mängides kummaliselt, on seatud või TTS ise.
+	See funktsioon on lisafunktsioon, et teha kindlaks, kas hääl, mis kõlab TTS -iga mängides kummaliselt, on seatud või TTS ise.
 	
 	Võite seda mõelda kui silumisfunktsioon.
 	

@@ -90,7 +90,7 @@
 
 ## Funció de visualització de frases modificada quan es reprodueix TTS
 
-	S’afegeix aquesta funció per confirmar si la veu que sona estranya quan es juga amb TTS s’estableix o TTS.
+	Aquesta funció és una característica addicional per determinar si la veu que sona estranya quan es juga amb TTS està configurada o TTS.
 	
 	Podeu pensar -ho com una funció de depuració.
 	

@@ -90,7 +90,7 @@
 
 ## Modificirana funkcija prikaza rečenica prilikom reprodukcije TTS
 
-	Ova se funkcija dodaje kako bi se potvrdilo je li glas koji zvuči čudno prilikom igranja s TTS -om postavljen ili sam TTS.
+	Ova je funkcija dodatna značajka za utvrđivanje je li glas koji zvuči čudno prilikom igranja s TTS -om postavljen ili sam TTS.
 	
 	To možete smatrati funkcijom uklanjanjem pogrešaka.
 	

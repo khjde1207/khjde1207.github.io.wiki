@@ -30,7 +30,7 @@
 	Nola instalatu iOS Ahotsa:
 	    IPhone ezarpenak-> Erabilera erraza-> Edukiaren eztabaida-> Ahotsa-> Korean
 	
-	Beste gailu batzuen kasuan, ezarpenak aldatu egiten dira bertsioaren edo enpresaren arabera, beraz deskargatu ahots osagarria "TTS" eta "Irakurri" bilatuz.
+	Gainerako gailu batzuen kasuan, ezarpenak aldatu egiten dira bertsioaren edo enpresaren arabera, beraz deskargatu ahots osagarria "TTS" eta "Irakurri" bilatuz.
 	
 	Web-a arakatzailea eraikitako funtzioa denez, Arakatzailearen arabera TTS ezarpenen muga dago.
 
@@ -90,7 +90,7 @@
 
 ## Esaldi aldatutako bistaratzeko funtzioa TTS erreproduzitzerakoan
 
-	Funtzio hau gehitzen da TTS-rekin jolastea edo TTS berak bere burua jolasean arraroa den ala ez baieztatzeko.
+	Funtzio hau funtzio osagarria da TTS-rekin jolastea edo TTS berak jolasean arraroa duen ahotsa adierazten duen ala ez zehazteko.
 	
 	Arazketa funtzio gisa pentsa dezakezu.
 	

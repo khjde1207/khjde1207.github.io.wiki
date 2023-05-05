@@ -7,7 +7,7 @@
 
 [Mesin TTS, Bahasa, Fungsi Pengaturan Suara](#Mesin-TTS,-Bahasa,-Fungsi-Pengaturan-Suara)
 
-[Mainkan fungsi](#Mainkan-fungsi)
+[Fungsi bermain](#Fungsi-bermain)
 
 [Teks yang membedakan kalimat.](#Teks-yang-membedakan-kalimat.)
 
@@ -38,7 +38,7 @@
 
 ---
 
-## Mainkan fungsi
+## Fungsi bermain
 
 	TTS Text Viewer adalah aplikasi yang dirancang untuk dukungan TTS, tetapi banyak orang menggunakannya sebagai penonton melalui peningkatan yang stabil selama dua tahun.
 	
@@ -90,7 +90,7 @@
 
 ## Fungsi tampilan kalimat yang dimodifikasi saat bermain TTS
 
-	Fungsi ini ditambahkan untuk mengkonfirmasi apakah suara yang terdengar aneh saat bermain dengan TTS diatur atau TTS itu sendiri.
+	Fungsi ini adalah fitur tambahan untuk menentukan apakah suara yang terdengar aneh saat bermain dengan TTS diatur atau TTS itu sendiri.
 	
 	Anda dapat menganggapnya sebagai fungsi debugging.
 	

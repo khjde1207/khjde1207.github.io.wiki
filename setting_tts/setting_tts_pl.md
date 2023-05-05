@@ -90,7 +90,7 @@
 
 ## Zmodyfikowane funkcja wyświetlania zdania podczas odtwarzania TTS
 
-	Ta funkcja jest dodawana, aby potwierdzić, czy głos, który brzmi dziwnie podczas gry z TTS, jest ustawiona, czy sama TTS.
+	Ta funkcja jest dodatkową funkcją, aby ustalić, czy głos, który brzmi dziwnie podczas gry z TTS, jest ustawiona, czy sama TTS.
 	
 	Możesz myśleć o tym jako o funkcji debugowania.
 	

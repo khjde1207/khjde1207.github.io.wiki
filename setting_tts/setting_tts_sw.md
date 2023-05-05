@@ -90,7 +90,7 @@
 
 ## Kazi ya kuonyesha sentensi iliyobadilishwa wakati wa kucheza TTS
 
-	Kazi hii inaongezwa ili kudhibitisha ikiwa sauti ambayo inasikika wakati wa kucheza na TTS imewekwa au TTS yenyewe.
+	Kazi hii ni kipengele cha ziada kuamua ikiwa sauti ambayo inasikika ya kushangaza wakati wa kucheza na TTS imewekwa au TTS yenyewe.
 	
 	Unaweza kuifikiria kama kazi ya kurekebisha.
 	

@@ -90,7 +90,7 @@
 
 ## Funksioni i shfaqjes së fjalisë së modifikuar kur luani tts
 
-	Ky funksion është shtuar për të konfirmuar nëse zëri që tingëllon i çuditshëm kur luani me TTS është vendosur ose vetë TTS.
+	Ky funksion është një veçori shtesë për të përcaktuar nëse zëri që tingëllon i çuditshëm kur luani me TTS është vendosur ose vetë TTS.
 	
 	Ju mund ta mendoni atë si një funksion debugging.
 	

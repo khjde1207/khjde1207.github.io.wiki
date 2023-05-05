@@ -30,7 +30,7 @@
 	İOS sesi nasıl yüklenir:
 	    İPhone Ayarları-> Kolay Kullanım-> İçerik Konuşma-> Voice-> Korece
 	
-	Diğer cihazlar söz konusu olduğunda, ayarlar sürüme veya şirkete bağlı olarak değişir, bu nedenle lütfen "TTS" ve "Read" i arayarak ek sesi indirin.
+	Diğer cihazlar söz konusu olduğunda, ayarlar sürüm veya şirkete bağlı olarak değişir, bu nedenle lütfen "TTS" ve "Read" i arayarak ek sesi indirin.
 	
 	Web, oluşturulmuş bir tarayıcı işlevi olduğundan, TTS ayarlarında tarayıcıya bağlı olarak bir sınırlama vardır.
 
@@ -90,7 +90,7 @@
 
 ## TTS oynarken değiştirilmiş cümle görüntüleme işlevi
 
-	Bu işlev, TTS ile oynarken garip görünen sesin ayarlandığını veya TTS'nin kendisini doğrulamak için eklenir.
+	Bu işlev, TTS ile oynarken garip görünen sesin ayarlanıp ayarlanmadığını veya TTS'nin kendisi olup olmadığını belirlemek için ek bir özelliktir.
 	
 	Bunu bir hata ayıklama işlevi olarak düşünebilirsiniz.
 	

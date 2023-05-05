@@ -90,7 +90,7 @@
 
 ## Función de visualización de frases modificada ao reproducir TTS
 
-	Esta función engádese para confirmar se a voz que soa estraña cando se xoga con TTS está configurada ou TTS en si.
+	Esta función é unha característica adicional para determinar se a voz que soa estraña cando se xoga con TTS está configurada ou TTS en si.
 	
 	Podes pensalo como unha función de depuración.
 	

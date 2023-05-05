@@ -30,7 +30,7 @@
 	Ungayifaka kanjani izwi le-iOS:
 	    Izilungiselelo ze-iPhone-> Ukusetshenziswa okulula-> Inkulumo Yokuqukethwe-> Izwi-> IsiKorea
 	
-	Endabeni yamanye amadivaysi, izilungiselelo ziyahlukahluka ngokuya ngenguqulo noma inkampani, ngakho-ke sicela ulande izwi elingeziwe ngokusesha i- "TTS" ne "Funda".
+	Endabeni yamanye amadivaysi, izilungiselelo ziyehluka ngokuya ngenguqulo noma inkampani, ngakho-ke sicela ulande izwi elingeziwe ngokusesha i- "TTS" ne "Funda".
 	
 	Njengoba iwebhu ingumsebenzi owakhelwe ngaphakathi - emkhawulweni wezilungiselelo ze-TTS ngokuya ngesiphequluli.
 
@@ -90,7 +90,7 @@
 
 ## Umsebenzi wokubonisa wemisho oguquliwe lapho udlala ama-TTS
 
-	Lo msebenzi wengezwa ukuqinisekisa ukuthi ngabe izwi lizwakala limangazayo lapho lidlala nge-TTS lisethwe noma i-TTS uqobo.
+	Lo msebenzi uyisici esengeziwe sokunquma ukuthi izwi elizwakala limangazayo lapho lidlala ngama-TTS kusethwe noma ama-tts uqobo.
 	
 	Ungacabanga ngayo njengomsebenzi wokulungisa iphutha.
 	

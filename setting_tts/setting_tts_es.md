@@ -90,7 +90,7 @@
 
 ## Función de visualización de oraciones modificada al reproducir TTS
 
-	Esta función se agrega para confirmar si la voz que suena extraña cuando se reproduce con TTS está establecida o TTS en sí.
+	Esta función es una característica adicional para determinar si la voz que suena extraña cuando se reproduce con TTS está establecida o TTS en sí.
 	
 	Puedes pensar en ello como una función de depuración.
 	

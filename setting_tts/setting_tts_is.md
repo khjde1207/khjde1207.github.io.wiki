@@ -90,7 +90,7 @@
 
 ## Breytt setningarsýningaraðgerð þegar þú spilar TTS
 
-	Þessari aðgerð er bætt við til að staðfesta hvort röddin sem hljómar undarlega þegar hún spilar með TTS er stillt eða TTS sjálf.
+	Þessi aðgerð er viðbótaraðgerð til að ákvarða hvort röddin sem hljómar undarlega þegar hún spilar með TTS er stillt eða TTS sjálf.
 	
 	Þú getur hugsað um það sem kembiforrit.
 	

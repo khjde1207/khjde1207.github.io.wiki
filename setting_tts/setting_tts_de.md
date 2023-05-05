@@ -90,7 +90,7 @@
 
 ## Änderung der Satzanzeigefunktion beim Abspielen von TTs
 
-	Diese Funktion wird hinzugefügt, um zu bestätigen, ob die Stimme, die beim Spielen mit TTS seltsam klingt, oder TTS selbst seltsam klingt.
+	Diese Funktion ist eine zusätzliche Funktion, um festzustellen, ob die Stimme, die beim Spielen mit TTS seltsam klingt, oder TTS selbst seltsam klingt.
 	
 	Sie können es als Debugging -Funktion betrachten.
 	

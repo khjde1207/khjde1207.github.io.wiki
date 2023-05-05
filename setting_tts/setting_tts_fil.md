@@ -90,7 +90,7 @@
 
 ## Binagong function ng pagpapakita ng pangungusap kapag naglalaro ng TTS
 
-	Ang pagpapaandar na ito ay idinagdag upang kumpirmahin kung ang boses na tunog na kakaiba kapag naglalaro sa TTS ay nakatakda o TTS mismo.
+	Ang pagpapaandar na ito ay isang karagdagang tampok upang matukoy kung ang boses na tunog na kakaiba kapag naglalaro sa TTS ay nakatakda o TTS mismo.
 	
 	Maaari mong isipin ito bilang isang pag -andar ng pag -debug.
 	

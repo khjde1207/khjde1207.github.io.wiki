@@ -30,7 +30,7 @@
 	Hoe je iOS -stem installeert:
 	    IPhone-instellingen-> eenvoudig gebruik-> content talk-> voice-> Koreaans
 	
-	In het geval van andere apparaten variëren de instellingen afhankelijk van de versie of het bedrijf, dus download de extra stem door "TTS" en "Read" te zoeken.
+	In het geval van andere apparaten variëren de instellingen, afhankelijk van de versie of het bedrijf, dus download de extra stem door "TTS" en "Read" te zoeken.
 	
 	Omdat internet een browser is gebouwd -in functie, is er een beperking in TTS -instellingen, afhankelijk van de browser.
 
@@ -90,7 +90,7 @@
 
 ## Gemodificeerde zinsweergavefunctie bij het spelen van TT's
 
-	Deze functie wordt toegevoegd om te bevestigen of de stem die vreemd klinkt bij het spelen met TTS is ingesteld of TTS zelf.
+	Deze functie is een extra functie om te bepalen of de stem die vreemd klinkt bij het spelen met TTS is ingesteld of TTS zelf.
 	
 	Je kunt het beschouwen als een foutopsporingsfunctie.
 	

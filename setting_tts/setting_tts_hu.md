@@ -1,5 +1,5 @@
 
-# TTS szövegmegjelenítő TTS beállítási funkció
+# TTS szövegmegfigyelő TTS beállítási funkció
 
 ## Lista
 
@@ -90,7 +90,7 @@
 
 ## Módosított mondat kijelző funkció TTS lejátszásakor
 
-	Ezt a funkciót hozzáadjuk annak megerősítéséhez, hogy a TTS -sel játszik, vagy maga a TTS -rel furcsának hangzó hang.
+	Ez a funkció egy további funkció annak meghatározására, hogy a TTS -sel való lejátszáskor furcsának hangzó hang vagy a TTS.
 	
 	Gondolhatja ezt hibakeresési funkciónak.
 	

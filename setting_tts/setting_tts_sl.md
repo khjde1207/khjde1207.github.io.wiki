@@ -1,5 +1,5 @@
 
-# TTS FUNCTION TTS TTS TTS
+# TTS FUNCTIRANJE TTS TTS TTS
 
 ## Seznam
 
@@ -90,7 +90,7 @@
 
 ## Spremenjena funkcija prikazovanja stavkov pri predvajanju TTS
 
-	Ta funkcija je dodana, da potrdi, ali je glas, ki se sliši čudno pri igranju s TTS, sam nastavljen ali TTS.
+	Ta funkcija je dodatna funkcija za ugotovitev, ali je glas, ki se sliši čuden, ko se igra s TTS, sam nastavljen ali TTS.
 	
 	Lahko si omislite funkcijo za odpravljanje napak.
 	

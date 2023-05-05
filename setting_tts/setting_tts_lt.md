@@ -15,7 +15,7 @@
 
 [Žiniasklaidos sąveika](#Žiniasklaidos-sąveika)
 
-[Modifikuota sakinio rodymo funkcija atliekant TTS](#Modifikuota-sakinio-rodymo-funkcija-atliekant-TTS)
+[Modifikuota sakinio rodymo funkcija žaidžiant TTS](#Modifikuota-sakinio-rodymo-funkcija-žaidžiant-TTS)
 
 ---
 
@@ -88,9 +88,9 @@
 
 ---
 
-## Modifikuota sakinio rodymo funkcija atliekant TTS
+## Modifikuota sakinio rodymo funkcija žaidžiant TTS
 
-	Ši funkcija pridedama siekiant patvirtinti, ar balsas, kuris skamba keistai žaidžiant su TTS, yra nustatytas, ar pats TTS.
+	Ši funkcija yra papildoma savybė, siekiant nustatyti, ar balsas, kuris skamba keistai žaidžiant su TTS, yra nustatytas, ar pats TTS.
 	
 	Galite galvoti apie tai kaip derinimo funkciją.
 	

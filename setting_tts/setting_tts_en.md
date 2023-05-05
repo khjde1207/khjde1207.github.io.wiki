@@ -30,7 +30,7 @@
 	How to install iOS voice:
 	    IPhone Settings-> Easy Use-> Content Talk-> Voice-> Korean
 	
-	In the case of other devices, the settings vary depending on the version or the company, so please download the additional voice by searching "TTS" and "Read".
+	In the case of other devices, the settings vary depending on the version or company, so please download the additional voice by searching "TTS" and "Read".
 	
 	Since the web is a browser built -in function, there is a limitation in TTS settings depending on the browser.
 
@@ -90,7 +90,7 @@
 
 ## Modified sentence display function when playing TTS
 
-	This function is added to confirm whether the voice that sounds strange when playing with TTS is set or TTS itself.
+	This function is an additional feature to determine whether the voice that sounds strange when playing with TTS is set or TTS itself.
 	
 	You can think of it as a debugging function.
 	

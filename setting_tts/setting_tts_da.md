@@ -1,5 +1,5 @@
 
-# TTS TEXT VISER TTS Indstillingsfunktion
+# TTS TEKST VISER TTS Indstillingsfunktion
 
 ## Liste
 
@@ -90,7 +90,7 @@
 
 ## Ændret sætning Display -funktion Når du spiller TTS
 
-	Denne funktion tilføjes for at bekræfte, om den stemme, der lyder underlig, når man spiller med TTS, er indstillet eller TTS selv.
+	Denne funktion er en ekstra funktion til at bestemme, om den stemme, der lyder underlig, når man spiller med TTS, er indstillet eller TTS selv.
 	
 	Du kan tænke på det som en fejlsøgningsfunktion.
 	

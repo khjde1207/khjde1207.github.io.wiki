@@ -90,7 +90,7 @@
 
 ## Fungsi paparan kalimat yang diubahsuai semasa bermain TTS
 
-	Fungsi ini ditambah untuk mengesahkan sama ada suara yang terdengar aneh ketika bermain dengan TTS ditetapkan atau TTS sendiri.
+	Fungsi ini adalah ciri tambahan untuk menentukan sama ada suara yang terdengar aneh ketika bermain dengan TTS ditetapkan atau TTS sendiri.
 	
 	Anda boleh memikirkannya sebagai fungsi debugging.
 	

@@ -90,7 +90,7 @@
 
 ## Upravená funkcia zobrazenia vety pri prehrávaní TTS
 
-	Táto funkcia sa pridá, aby sa potvrdilo, či je hlas, ktorý znie čudne pri hraní s TTS, nastavený alebo samotný TTS.
+	Táto funkcia je ďalšou vlastnosťou na určenie, či je hlas, ktorý znie čudne pri hraní s TTS, nastavený alebo samotný TTS.
 	
 	Môžete to považovať za funkciu ladenia.
 	

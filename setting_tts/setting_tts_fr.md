@@ -30,7 +30,7 @@
 	Comment installer iOS Voice:
 	    Paramètres iPhone-> Utilisation facile-> Contenu Talk-> voix-> coréen
 	
-	Dans le cas d'autres appareils, les paramètres varient en fonction de la version ou de la société, veuillez donc télécharger la voix supplémentaire en recherchant "TTS" et "Lire".
+	Dans le cas d'autres appareils, les paramètres varient en fonction de la version ou de l'entreprise, veuillez donc télécharger la voix supplémentaire en recherchant "TTS" et "Read".
 	
 	Étant donné que le Web est une fonction de navigateur construit, il y a une limitation dans les paramètres TTS en fonction du navigateur.
 
@@ -90,7 +90,7 @@
 
 ## Fonction d'affichage de phrase modifiée lors de la lecture de TTS
 
-	Cette fonction est ajoutée pour confirmer si la voix qui semble étrange lorsque vous jouez avec TTS est définie ou TTS elle-même.
+	Cette fonction est une fonctionnalité supplémentaire pour déterminer si la voix qui semble étrange lors de la lecture avec TTS est définie ou TTS elle-même.
 	
 	Vous pouvez le considérer comme une fonction de débogage.
 	

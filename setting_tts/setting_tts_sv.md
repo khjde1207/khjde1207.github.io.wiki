@@ -90,7 +90,7 @@
 
 ## Modifierad meningsfunktion när du spelar TTS
 
-	Denna funktion läggs till för att bekräfta om rösten som låter konstig när du spelar med TTS är inställd eller TTS själv.
+	Denna funktion är en ytterligare funktion för att avgöra om rösten som låter konstig när du spelar med TTS är inställd eller TTS själv.
 	
 	Du kan tänka på det som en felsökningsfunktion.
 	

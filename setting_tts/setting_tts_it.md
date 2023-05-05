@@ -30,7 +30,7 @@
 	Come installare la voce iOS:
 	    Impostazioni per iPhone-> Easy use-> Content Talk-> Voice-> Corea
 	
-	Nel caso di altri dispositivi, le impostazioni variano a seconda della versione o dell'azienda, quindi scarica la voce aggiuntiva cercando "TTS" e "Leggi".
+	Nel caso di altri dispositivi, le impostazioni variano a seconda della versione o dell'azienda, quindi scarica la voce aggiuntiva cercando "TTS" e "leggi".
 	
 	Poiché il Web è una funzione browser incorporata, vi è una limitazione nelle impostazioni TTS a seconda del browser.
 
@@ -90,7 +90,7 @@
 
 ## Funzione di visualizzazione della frase modificata durante la riproduzione di TTS
 
-	Questa funzione viene aggiunta per confermare se la voce che sembra strana quando si gioca con TTS è impostata o TTS stesso.
+	Questa funzione è una caratteristica aggiuntiva per determinare se la voce che sembra strana quando si gioca con TTS è impostata o TTS stesso.
 	
 	Puoi pensarlo come una funzione di debug.
 	

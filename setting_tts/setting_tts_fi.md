@@ -90,7 +90,7 @@
 
 ## Muokattu lauseen näyttötoiminto TTS: n pelatessa
 
-	Tämä toiminto lisätään vahvistamaan, onko ääni, joka kuulostaa oudolta TTS: n kanssa pelatessa, tai itse TTS.
+	Tämä toiminto on ylimääräinen ominaisuus sen määrittämiseksi, onko ääni, joka kuulostaa oudolta TTS: n kanssa pelaamalla, tai itse TTS.
 	
 	Voit ajatella sitä virheenkorjaustoiminnona.
 	

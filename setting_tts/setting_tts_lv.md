@@ -90,7 +90,7 @@
 
 ## Modificēta teikuma displeja funkcija, spēlējot TTS
 
-	Šī funkcija tiek pievienota, lai apstiprinātu, vai balss, kas izklausās dīvaini, spēlējot ar TTS, ir iestatīta vai pati TTS.
+	Šī funkcija ir papildu funkcija, lai noteiktu, vai balss, kas izklausās dīvaini, spēlējoties ar TTS, ir iestatīta vai pati TTS.
 	
 	Jūs to varat iedomāties kā atkļūdošanas funkciju.
 	
