@@ -188,3 +188,11 @@
 	Тіпті кішкене қозғалыс тіпті саусақ шаршауын азайтуға мәжбүр етеді.
 
 [![Жылжу жылдамдығын басқару функциясы](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Тізім](#Тізім)
+
+---
+
+

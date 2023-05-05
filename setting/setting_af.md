@@ -188,3 +188,11 @@
 	Selfs 'n klein beweging kan vingervermoeidheid verminder deur jou te dwing om baie te blaai.
 
 [![Rolspoedbeheerfunksie](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lys](#Lys)
+
+---
+
+

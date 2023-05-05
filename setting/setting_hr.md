@@ -188,3 +188,11 @@
 	Čak i mali pokret može smanjiti umor prsta prisiljavajući vas da se puno pomaknete.
 
 [![Funkcija kontrole brzine pomicanja](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Popis](#Popis)
+
+---
+
+

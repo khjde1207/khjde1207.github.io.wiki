@@ -188,3 +188,11 @@
 	એક નાનકડી ચળવળ પણ તમને ઘણું સ્ક્રોલ કરવા માટે દબાણ કરીને આંગળીની થાકને ઘટાડી શકે છે.
 
 [![સ્ક્રોલ સ્પીડ કંટ્રોલ ફંક્શન](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[યાદી](#યાદી)
+
+---
+
+

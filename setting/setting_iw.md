@@ -188,3 +188,11 @@
 	אפילו תנועה קטנה יכולה להפחית את עייפות האצבעות בכך שהיא מכריחה אותך לגלול הרבה.
 
 [![פונקציית בקרת מהירות גלילה](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[רשימה](#רשימה)
+
+---
+
+

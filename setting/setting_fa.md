@@ -188,3 +188,11 @@
 	حتی یک حرکت کوچک می تواند با مجبور کردن زیاد به شما ، خستگی انگشت را کاهش دهد.
 
 [![عملکرد کنترل سرعت پیمایش](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[لیست](#لیست)
+
+---
+
+

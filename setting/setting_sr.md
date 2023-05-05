@@ -188,3 +188,11 @@
 	Чак и мали покрет може смањити умор прста, присиљавајући вас да се пуно крећете.
 
 [![Функција контроле брзине кретања](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Листа](#Листа)
+
+---
+
+

@@ -188,3 +188,11 @@
 	Jopa pieni liike voi vähentää sormen väsymystä pakottamalla sinut vierittämään paljon.
 
 [![Vieritysnopeuden ohjaustoiminto](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lista](#Lista)
+
+---
+
+

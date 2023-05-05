@@ -188,3 +188,11 @@
 	Zelfs een kleine beweging kan vingervermoeidheid verminderen door u te dwingen veel te scrollen.
 
 [![Scroll -snelheidsregelingsfunctie](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lijst](#Lijst)
+
+---
+
+

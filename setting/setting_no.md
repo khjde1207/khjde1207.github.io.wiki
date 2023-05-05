@@ -188,3 +188,11 @@
 	Selv en liten bevegelse kan redusere fingertretthet ved å tvinge deg til å bla mye.
 
 [![Rullehastighetskontrollfunksjon](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Liste](#Liste)
+
+---
+
+

@@ -188,3 +188,11 @@
 	Même un petit mouvement peut réduire la fatigue des doigts en vous forçant à faire défiler beaucoup.
 
 [![Fonction de contrôle de la vitesse de défilement](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Liste](#Liste)
+
+---
+
+

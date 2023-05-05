@@ -188,3 +188,11 @@
 	Edhe një lëvizje e vogël mund të zvogëlojë lodhjen e gishtit duke ju detyruar të lëvizni shumë.
 
 [![Funksioni i kontrollit të shpejtësisë së lëvizjes](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Listë](#Listë)
+
+---
+
+

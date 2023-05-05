@@ -188,3 +188,11 @@
 	Incluso un pequeno movemento pode reducir a fatiga dos dedos obrigándolle a desprazar moito.
 
 [![Función de control de velocidade de desprazamento](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lista](#Lista)
+
+---
+
+

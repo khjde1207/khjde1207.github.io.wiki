@@ -188,3 +188,11 @@
 	एक सानो आन्दोलनसमेत तपाइँलाई धेरै स्क्रोल गर्न जबरजस्ती गर्न को लागी औंला थकान कम गर्न सक्छ।
 
 [![स्क्रोल गति नियन्त्रण प्रकार्य](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[सुची](#सुची)
+
+---
+
+

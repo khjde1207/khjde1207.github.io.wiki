@@ -188,3 +188,11 @@
 	Net mažas judesys gali sumažinti pirštų nuovargį, priversdamas jus daug slinkti.
 
 [![Slinkties greičio valdymo funkcija](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Sąrašas](#Sąrašas)
+
+---
+
+

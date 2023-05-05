@@ -188,3 +188,11 @@
 	Kahit na ang isang maliit na paggalaw ay maaaring mabawasan ang pagkapagod ng daliri sa pamamagitan ng pagpilit sa iyo na mag -scroll ng maraming.
 
 [![Pag -andar ng bilis ng control ng scroll](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Ilista](#Ilista)
+
+---
+
+

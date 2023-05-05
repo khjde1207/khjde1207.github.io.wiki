@@ -188,3 +188,11 @@
 	Even a small movement can reduce finger fatigue by forcing you to scroll a lot.
 
 [![Scroll speed control function](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[List](#List)
+
+---
+
+

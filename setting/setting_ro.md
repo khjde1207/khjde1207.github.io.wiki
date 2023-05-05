@@ -188,3 +188,11 @@
 	Chiar și o mișcare mică poate reduce oboseala degetelor, forțându -vă să derulați mult.
 
 [![Funcția de control a vitezei de defilare](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Listă](#Listă)
+
+---
+
+

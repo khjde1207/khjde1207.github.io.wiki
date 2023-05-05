@@ -188,3 +188,11 @@
 	አንድ ትንሽ እንቅስቃሴ እንኳን ብዙ ለማሸብለል በማግኘቱ ጣት ድካም ሊቀንስ ይችላል.
 
 [![የፍጥነት መቆጣጠሪያ ተግባርን ያሸብሉ](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[ዝርዝር](#ዝርዝር)
+
+---
+
+

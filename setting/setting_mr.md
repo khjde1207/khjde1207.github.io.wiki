@@ -188,3 +188,11 @@
 	अगदी लहान हालचाली देखील आपल्याला खूप स्क्रोल करण्यास भाग पाडून बोटाची थकवा कमी करू शकते.
 
 [![स्क्रोल स्पीड कंट्रोल फंक्शन](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[यादी](#यादी)
+
+---
+
+

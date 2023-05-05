@@ -188,3 +188,11 @@
 	Mesmo um pequeno movimento pode reduzir a fadiga dos dedos, forçando você a rolar muito.
 
 [![Função de controle de velocidade de rolagem](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lista](#Lista)
+
+---
+
+

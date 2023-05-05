@@ -188,3 +188,11 @@
 	Bahkan gerakan kecil dapat mengurangi kelelahan jari dengan memaksa Anda untuk menggulir banyak.
 
 [![Fungsi Kontrol Kecepatan Gulir](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Daftar](#Daftar)
+
+---
+
+

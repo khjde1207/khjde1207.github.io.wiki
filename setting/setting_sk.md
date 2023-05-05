@@ -188,3 +188,11 @@
 	Dokonca aj malý pohyb môže znížiť únavu prstov tým, že vás núti veľa posúvať.
 
 [![Funkcia riadenia rýchlosti posúvania](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Zoznam](#Zoznam)
+
+---
+
+

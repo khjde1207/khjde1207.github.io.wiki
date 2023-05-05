@@ -188,3 +188,11 @@
 	Celo majhno gibanje lahko zmanjša utrujenost s prstom, tako da vas prisili, da se veliko pomikate.
 
 [![Funkcija krmiljenja hitrosti pomikanja](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Seznam](#Seznam)
+
+---
+
+

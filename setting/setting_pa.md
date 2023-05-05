@@ -188,3 +188,11 @@
 	ਇਥੋਂ ਤਕ ਕਿ ਇਕ ਛੋਟੀ ਜਿਹੀ ਲਹਿਰ ਤੁਹਾਨੂੰ ਬਹੁਤ ਸਾਰੀਆਂ ਸਕ੍ਰੌਲ ਕਰਨ ਲਈ ਮਜਬੂਰ ਕਰਕੇ ਫਿੰਗਰ ਥਕਾਵਟ ਨੂੰ ਘਟਾ ਸਕਦੀ ਹੈ.
 
 [![ਸਕ੍ਰੌਲ ਸਪੀਡ ਕੰਟਰੋਲ ਫੰਕਸ਼ਨ](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[ਸੂਚੀ](#ਸੂਚੀ)
+
+---
+
+

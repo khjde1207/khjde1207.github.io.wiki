@@ -188,3 +188,11 @@
 	Malah pergerakan kecil dapat mengurangkan keletihan jari dengan memaksa anda untuk menatal banyak.
 
 [![Fungsi Kawalan Kelajuan Tatal](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Senarai](#Senarai)
+
+---
+
+

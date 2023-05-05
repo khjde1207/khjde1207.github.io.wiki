@@ -188,3 +188,11 @@
 	小さな動きでさえ、多くのスクロールを強制することにより、指の疲労を軽減できます。
 
 [![速度制御機能をスクロールします](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[リスト](#リスト)
+
+---
+
+

@@ -188,3 +188,11 @@
 	Incluso un pequeño movimiento puede reducir la fatiga de los dedos al obligarlo a desplazarse mucho.
 
 [![Función de control de velocidad de desplazamiento](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lista](#Lista)
+
+---
+
+

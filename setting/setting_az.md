@@ -188,3 +188,11 @@
 	Hətta kiçik bir hərəkət belə bir çox fırladın, barmaq yorğunluğunu azalda bilər.
 
 [![Sürət idarəetmə funksiyasını fırladın](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Siyahı](#Siyahı)
+
+---
+
+

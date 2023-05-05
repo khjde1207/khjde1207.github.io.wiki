@@ -188,3 +188,11 @@
 	Még egy kis mozgás is csökkentheti az ujj fáradtságát azáltal, hogy sokat görgeti.
 
 [![Görgetni a sebességszabályozó funkciót](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lista](#Lista)
+
+---
+
+

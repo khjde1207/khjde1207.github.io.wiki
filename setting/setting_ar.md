@@ -188,3 +188,11 @@
 	حتى حركة صغيرة يمكن أن تقلل من التعب من الإصبع عن طريق إجبارك على التمرير كثيرًا.
 
 [![وظيفة التحكم في سرعة التمرير](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[قائمة](#قائمة)
+
+---
+
+

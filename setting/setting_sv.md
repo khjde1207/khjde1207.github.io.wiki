@@ -188,3 +188,11 @@
 	Till och med en liten rörelse kan minska fingertrötthet genom att tvinga dig att bläddra mycket.
 
 [![Rullhastighetskontrollfunktion](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lista](#Lista)
+
+---
+
+

@@ -188,3 +188,11 @@
 	Nawet niewielki ruch może zmniejszyć zmęczenie palcami, zmuszając cię do szerokiego przewijania.
 
 [![Funkcja kontroli prędkości przewijania](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Lista](#Lista)
+
+---
+
+

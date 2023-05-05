@@ -188,3 +188,11 @@
 	Isegi väike liikumine võib vähendada sõrme väsimust, sundides teid palju kerima.
 
 [![Kerimiskiiruse juhtimise funktsioon](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Nimekiri](#Nimekiri)
+
+---
+
+

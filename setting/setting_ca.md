@@ -188,3 +188,11 @@
 	Fins i tot un petit moviment pot reduir la fatiga dels dits obligant -vos a desplaçar -vos molt.
 
 [![Funció de control de la velocitat de desplaçament](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Inscriure](#Inscriure)
+
+---
+
+

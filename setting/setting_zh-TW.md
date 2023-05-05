@@ -188,3 +188,11 @@
 	即使是小動作也可以通過迫使您滾動大量滾動來減輕手指疲勞。
 
 [![滾動速度控制功能](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[列表](#列表)
+
+---
+
+

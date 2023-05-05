@@ -190,3 +190,11 @@
 	조금만 움직여도 스크롤 을 많이 하도록 하여 손가락의 피로도를 줄일 수 있습니다.
 
 [![스크롤 속도 조절 기능](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[목록](#목록)
+
+---
+
+

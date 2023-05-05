@@ -188,3 +188,11 @@
 	Ngay cả một chuyển động nhỏ cũng có thể làm giảm mệt mỏi ngón tay bằng cách buộc bạn phải cuộn rất nhiều.
 
 [![Chức năng điều khiển tốc độ cuộn](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Danh sách](#Danh sách)
+
+---
+
+

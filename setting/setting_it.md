@@ -188,3 +188,11 @@
 	Anche un piccolo movimento può ridurre la fatica delle dita costringendoti a scorrere molto.
 
 [![Funzione di controllo della velocità di scorrimento](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Elenco](#Elenco)
+
+---
+
+

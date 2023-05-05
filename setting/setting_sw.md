@@ -188,3 +188,11 @@
 	Hata harakati ndogo inaweza kupunguza uchovu wa kidole kwa kukulazimisha kusonga sana.
 
 [![Kazi ya kudhibiti kasi ya kazi](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Orodha](#Orodha)
+
+---
+
+

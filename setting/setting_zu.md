@@ -188,3 +188,11 @@
 	Ngisho nokunyakaza okuncane kunganciphisa ukukhathala ngomunwe ngokukuphoqa ukuthi upheqa kakhulu.
 
 [![Skrolela umsebenzi wokulawula isivinini](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Bhala uhlu](#Bhala uhlu)
+
+---
+
+

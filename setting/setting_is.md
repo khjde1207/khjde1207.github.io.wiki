@@ -188,3 +188,11 @@
 	Jafnvel lítil hreyfing getur dregið úr fingri þreytu með því að neyða þig til að fletta mikið.
 
 [![Skrunastjórnunaraðgerð](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Listi](#Listi)
+
+---
+
+

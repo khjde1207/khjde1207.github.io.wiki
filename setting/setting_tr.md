@@ -188,3 +188,11 @@
 	Küçük bir hareket bile sizi çok kaydırmaya zorlayarak parmak yorgunluğunu azaltabilir.
 
 [![Kaydırma Hız Kontrol Fonksiyonu](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Liste](#Liste)
+
+---
+
+

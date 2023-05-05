@@ -188,3 +188,11 @@
 	یہاں تک کہ ایک چھوٹی سی تحریک آپ کو بہت سکرول کرنے پر مجبور کرکے انگلی کی تھکاوٹ کو کم کرسکتی ہے۔
 
 [![اسکرول اسپیڈ کنٹرول فنکشن](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[فہرست](#فہرست)
+
+---
+
+

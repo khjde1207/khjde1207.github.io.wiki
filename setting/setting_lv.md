@@ -188,3 +188,11 @@
 	Pat neliela kustība var samazināt pirkstu nogurumu, piespiežot jūs daudz ritināt.
 
 [![Ritināšanas ātruma kontroles funkcija](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Saraksts](#Saraksts)
+
+---
+
+

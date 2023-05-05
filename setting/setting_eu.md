@@ -188,3 +188,11 @@
 	Mugimendu txiki batek hatz nekea murriztu dezake, asko korritzeko behartuta.
 
 [![Korritze-abiadura kontrolatzeko funtzioa](https://img.youtube.com/vi/iMf5AqeySYM/0.jpg)](https://youtube.com/shorts/iMf5AqeySYM?feature=share)
+
+
+
+[Zerrenda](#Zerrenda)
+
+---
+
+
