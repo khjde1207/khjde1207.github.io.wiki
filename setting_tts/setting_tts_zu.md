@@ -95,10 +95,6 @@
 	Ungacabanga ngayo njengomsebenzi wokulungisa iphutha.
 	
 	Kufundwa ngokuhlukile ezincwadini zokufaka ezingokoqobo, kwenzeka kaningi. Lapho lesi sici sesivuliwe, isihlungi sesiphothuliwe futhi uhlamvu lokugcina oluthunyelwe ohlangothini lwe-TTS luboniswa esikrinini.
-	
-	Uma uhlukile ezincwadini ozibonayo, sicela ubike kumenzi.
-	
-	Endabeni ye-iOS ne-Samsung, ngibikile kaninginingi futhi ngigxunyekwe enguqulweni elandelayo.
 
 
 

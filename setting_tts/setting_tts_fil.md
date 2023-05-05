@@ -95,10 +95,6 @@
 	Maaari mong isipin ito bilang isang pag -andar ng pag -debug.
 	
 	Iba -iba ang pagbabasa mula sa aktwal na mga titik ng pag -input, madalas na nangyayari. Kapag naka -on ang tampok na ito, nakumpleto ang filter at ang pangwakas na karakter na ipinadala sa panig ng TTS ay ipinapakita sa screen.
-	
-	Kung naiiba ka sa mga titik na nakikita mo, mangyaring mag -ulat sa tagagawa.
-	
-	Sa kaso ng iOS at Samsung, maraming beses na akong naiulat at na -patched sa susunod na bersyon.
 
 
 

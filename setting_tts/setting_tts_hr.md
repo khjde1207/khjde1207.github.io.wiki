@@ -95,10 +95,6 @@
 	To možete smatrati funkcijom uklanjanjem pogrešaka.
 	
 	Čitanje drugačije od stvarnih ulaznih slova, često se događa. Kad se ova značajka uključi, filter je dovršen i konačni znak poslat na TTS stranu prikazan je na zaslonu.
-	
-	Ako se razlikujete od pisama koja vidite, prijavite se proizvođaču.
-	
-	U slučaju iOS -a i Samsunga, prijavio sam se nekoliko puta i zakrpljen sam u sljedećoj verziji.
 
 
 

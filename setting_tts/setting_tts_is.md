@@ -95,10 +95,6 @@
 	Þú getur hugsað um það sem kembiforrit.
 	
 	Lestur á annan hátt en raunveruleg inntakstafi, kemur oft fyrir. Þegar kveikt er á þessari aðgerð er síunni lokið og lokapersónan sem send er til TTS hliðar birtist á skjánum.
-	
-	Ef þú ert frábrugðinn bréfunum sem þú sérð, vinsamlegast tilkynntu framleiðandanum.
-	
-	Þegar um er að ræða iOS og Samsung hef ég greint nokkrum sinnum og verið lagður í næstu útgáfu.
 
 
 

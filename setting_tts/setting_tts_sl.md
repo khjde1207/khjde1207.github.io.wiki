@@ -95,10 +95,6 @@
 	Lahko si omislite funkcijo za odpravljanje napak.
 	
 	Branje drugače od dejanskih vhodnih črk se pogosto pojavlja. Ko je ta funkcija vklopljena, je filter zaključen in končni znak, poslan na stran TTS, se prikaže na zaslonu.
-	
-	Če se razlikujete od črk, ki jih vidite, prijavite proizvajalcu.
-	
-	V primeru iOS in Samsung sem že večkrat poročal in bil zakrpan v naslednji različici.
 
 
 

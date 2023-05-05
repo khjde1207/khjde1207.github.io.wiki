@@ -95,10 +95,6 @@
 	Môžete to považovať za funkciu ladenia.
 	
 	Čítanie inak ako skutočné vstupné písmená sa často vyskytuje. Po zapnutí tejto funkcie je filter dokončený a konečný znak odoslaný na stranu TTS sa zobrazí na obrazovke.
-	
-	Ak sa líšite od listov, ktoré vidíte, nahláste sa výrobcovi.
-	
-	V prípade iOS a Samsung som nahlásil niekoľkokrát a bol som opravený v ďalšej verzii.
 
 
 

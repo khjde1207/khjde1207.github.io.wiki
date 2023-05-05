@@ -95,10 +95,6 @@
 	Arazketa funtzio gisa pentsa dezakezu.
 	
 	Benetako sarrerako letretatik beste modu batera irakurtzea, askotan gertatzen da. Ezaugarri hau aktibatuta dagoenean, iragazkia amaitu da eta TTS alboan bidalitako azken karakterea pantailan agertzen da.
-	
-	Ikusten dituzun letretatik desberdina bazara, jakinarazi ezazu fabrikatzaileari.
-	
-	IOS eta Samsungen kasuan, hainbat aldiz jakinarazi dut eta hurrengo bertsioan adabaki izan dira.
 
 
 

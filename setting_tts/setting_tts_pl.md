@@ -95,10 +95,6 @@
 	Możesz myśleć o tym jako o funkcji debugowania.
 	
 	Często występuje inaczej czytanie od rzeczywistych liter wejściowych. Po włączeniu tej funkcji filtr jest zakończony, a ostateczny znak wysyłany do strony TTS jest wyświetlany na ekranie.
-	
-	Jeśli różnią się od listów, które widzisz, zgłoś producenta.
-	
-	W przypadku iOS i Samsunga poinformowałem kilka razy i zostałem załatany w następnej wersji.
 
 
 

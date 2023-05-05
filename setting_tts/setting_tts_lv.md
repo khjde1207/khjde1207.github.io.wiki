@@ -95,10 +95,6 @@
 	Jūs to varat iedomāties kā atkļūdošanas funkciju.
 	
 	Lasīšana atšķirīgi no faktiskajiem ievades burtiem, bieži notiek. Kad šī funkcija ir ieslēgta, filtrs ir pabeigts, un ekrānā tiek parādīts galīgais raksturs, kas nosūtīts uz TTS pusi.
-	
-	Ja jūs atšķiraties no redzētajiem burtiem, lūdzu, ziņojiet ražotājam.
-	
-	IOS un Samsung gadījumā es esmu ziņojis vairākas reizes un ir ielikts nākamajā versijā.
 
 
 

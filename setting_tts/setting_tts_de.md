@@ -95,10 +95,6 @@
 	Sie können es als Debugging -Funktion betrachten.
 	
 	Lesen anders als die tatsächlichen Eingangsbuchstaben, häufig treten auf. Wenn diese Funktion eingeschaltet ist, wird der Filter abgeschlossen und das endgültige Zeichen, das an die TTS -Seite gesendet wird, wird auf dem Bildschirm angezeigt.
-	
-	Wenn Sie sich von den von Ihnen angezeigten Briefen unterscheiden, melden Sie sich bitte dem Hersteller.
-	
-	Im Fall von iOS und Samsung habe ich mehrmals gemeldet und wurde in der nächsten Version gepatcht.
 
 
 

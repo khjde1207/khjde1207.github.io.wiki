@@ -95,10 +95,6 @@
 	Vous pouvez le considérer comme une fonction de débogage.
 	
 	La lecture différemment des lettres d'entrée réelles se produit souvent. Lorsque cette fonction est activée, le filtre est terminé et le caractère final envoyé du côté TTS s'affiche à l'écran.
-	
-	Si vous êtes différent des lettres que vous voyez, veuillez vous présenter au fabricant.
-	
-	Dans le cas d'iOS et de Samsung, j'ai signalé plusieurs fois et j'ai été corrigé dans la version suivante.
 
 
 

@@ -95,10 +95,6 @@
 	Anda dapat menganggapnya sebagai fungsi debugging.
 	
 	Membaca secara berbeda dari huruf input yang sebenarnya, sering terjadi. Ketika fitur ini dihidupkan, filter selesai dan karakter akhir yang dikirim ke sisi TTS ditampilkan di layar.
-	
-	Jika Anda berbeda dari surat yang Anda lihat, silakan laporkan ke produsen.
-	
-	Dalam kasus iOS dan Samsung, saya telah melaporkan beberapa kali dan telah ditambal di versi berikutnya.
 
 
 

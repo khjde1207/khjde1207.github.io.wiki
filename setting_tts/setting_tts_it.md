@@ -95,10 +95,6 @@
 	Puoi pensarlo come una funzione di debug.
 	
 	Leggendo in modo diverso dalle lettere di input effettive, spesso si verifica. Quando questa funzione è attivata, il filtro viene completato e il carattere finale inviato sul lato TTS viene visualizzato sullo schermo.
-	
-	Se sei diverso dalle lettere che vedi, segnala al produttore.
-	
-	Nel caso di iOS e Samsung, ho segnalato più volte e sono stato patchato nella prossima versione.
 
 
 

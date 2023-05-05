@@ -95,10 +95,6 @@
 	Ju mund ta mendoni atë si një funksion debugging.
 	
 	Leximi ndryshe nga shkronjat e hyrjes aktuale, shpesh ndodh. Kur kjo veçori është e ndezur, filtri është përfunduar dhe personazhi përfundimtar i dërguar në anën TTS shfaqet në ekran.
-	
-	Nëse jeni të ndryshëm nga letrat që shihni, ju lutemi raportoni tek prodhuesi.
-	
-	Në rastin e iOS dhe Samsung, unë kam raportuar disa herë dhe jam futur në versionin tjetër.
 
 
 

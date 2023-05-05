@@ -95,10 +95,6 @@
 	Você pode pensar nisso como uma função de depuração.
 	
 	Lendo de maneira diferente das letras de entrada reais, geralmente ocorre. Quando esse recurso é ativado, o filtro é concluído e o caractere final enviado para o lado TTS é exibido na tela.
-	
-	Se você é diferente das cartas que vê, informe ao fabricante.
-	
-	No caso do iOS e Samsung, relatei várias vezes e fui corrigido na próxima versão.
 
 
 

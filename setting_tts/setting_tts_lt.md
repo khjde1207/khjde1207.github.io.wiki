@@ -95,10 +95,6 @@
 	Galite galvoti apie tai kaip derinimo funkciją.
 	
 	Skaitymas kitaip nei faktinės įvesties raidės dažnai būna. Kai ši funkcija įjungta, filtras baigtas ir ekrane rodomas galutinis simbolis, išsiųstas į TTS pusę.
-	
-	Jei skiriasi nuo matomų raidžių, prašome pranešti gamintojui.
-	
-	„IOS“ ir „Samsung“ atveju aš kelis kartus pranešiau ir buvau pataisytas kitoje versijoje.
 
 
 

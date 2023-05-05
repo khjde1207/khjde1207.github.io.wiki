@@ -95,10 +95,6 @@
 	U kan dit as 'n ontfoutingfunksie beskou.
 	
 	Lees anders as die werklike insetbriewe, kom dikwels voor. As hierdie funksie aangeskakel is, word die filter voltooi en word die finale karakter wat aan die TTS -kant gestuur word, op die skerm vertoon.
-	
-	As u verskil van die briewe wat u sien, moet u dit aan die vervaardiger rapporteer.
-	
-	In die geval van iOS en Samsung het ek al verskeie kere berig en in die volgende weergawe gelap.
 
 
 

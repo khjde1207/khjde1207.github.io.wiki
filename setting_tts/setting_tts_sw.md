@@ -95,10 +95,6 @@
 	Unaweza kuifikiria kama kazi ya kurekebisha.
 	
 	Kusoma tofauti na herufi halisi za pembejeo, mara nyingi hufanyika. Wakati huduma hii imewashwa, kichujio kinakamilika na tabia ya mwisho iliyotumwa kwa upande wa TTS inaonyeshwa kwenye skrini.
-	
-	Ikiwa wewe ni tofauti na barua unazoona, tafadhali ripoti kwa mtengenezaji.
-	
-	Kwa upande wa iOS na Samsung, nimeripoti mara kadhaa na nimewekwa kwenye toleo linalofuata.
 
 
 

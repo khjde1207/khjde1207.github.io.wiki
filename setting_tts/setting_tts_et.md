@@ -95,10 +95,6 @@
 	Võite seda mõelda kui silumisfunktsioon.
 	
 	Lugemine erinevalt tegelikest sisendtähtedest, sageli toimub. Kui see funktsioon on sisse lülitatud, on filter lõpule viidud ja ekraanil kuvatakse TTS -küljele saadetud lõplik märk.
-	
-	Kui erinete nähtavatest kirjadest, palun teatage tootjale.
-	
-	IOS -i ja Samsungi puhul olen teatanud mitu korda ja see on järgmises versioonis lappitud.
 
 
 

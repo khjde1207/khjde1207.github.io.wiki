@@ -95,10 +95,6 @@
 	Du kan tænke på det som en fejlsøgningsfunktion.
 	
 	Læsning forskelligt fra de faktiske inputbreve forekommer ofte. Når denne funktion er tændt, er filteret afsluttet, og den endelige karakter, der sendes til TTS -siden, vises på skærmen.
-	
-	Hvis du er forskellig fra de breve, du ser, skal du rapportere til producenten.
-	
-	I tilfælde af iOS og Samsung har jeg rapporteret flere gange og er blevet lappet i den næste version.
 
 
 

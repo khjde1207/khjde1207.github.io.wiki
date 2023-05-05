@@ -95,10 +95,6 @@
 	Můžete to považovat za funkci ladění.
 	
 	Čtení odlišně od skutečných vstupních písmen se často vyskytuje. Po zapnutí této funkce je filtr dokončen a na obrazovce se zobrazí konečný znak odeslaný na stranu TTS.
-	
-	Pokud se liší od písmen, která vidíte, nahlaste prosím výrobci.
-	
-	V případě iOS a Samsung jsem několikrát hlásil a byl jsem opraven v další verzi.
 
 
 

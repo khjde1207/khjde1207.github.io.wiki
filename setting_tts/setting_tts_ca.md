@@ -95,10 +95,6 @@
 	Podeu pensar -ho com una funció de depuració.
 	
 	Sovint es produeix la lectura diferent de les lletres d’entrada reals. Quan aquesta funció està activada, el filtre es completa i el caràcter final enviat al costat TTS es mostra a la pantalla.
-	
-	Si sou diferents de les cartes que veieu, informeu -vos al fabricant.
-	
-	En el cas d’iOS i Samsung, he informat diverses vegades i he estat enganxat a la següent versió.
 
 
 

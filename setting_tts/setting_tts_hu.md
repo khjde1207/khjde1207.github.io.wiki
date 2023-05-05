@@ -95,10 +95,6 @@
 	Gondolhatja ezt hibakeresési funkciónak.
 	
 	A tényleges bemeneti betűktől eltérően olvasható, gyakran fordul elő. Amikor ez a szolgáltatás be van kapcsolva, a szűrő befejeződik, és a TTS oldalára küldött végső karakter megjelenik a képernyőn.
-	
-	Ha különbözik a látott betűktől, kérjük, jelentse a gyártónak.
-	
-	Az iOS és a Samsung esetében többször számoltam be, és a következő verzióban javítottam.
 
 
 

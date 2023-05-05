@@ -95,10 +95,6 @@
 	Bunu bir mekuklama funksiyası kimi düşünə bilərsiniz.
 	
 	Həqiqi giriş məktublarından fərqli olaraq oxumaq, tez-tez olur. Bu xüsusiyyət açıldıqda, filtr tamamlanır və TTS tərəfinə göndərilən son personaj ekranda göstərilir.
-	
-	Gördüyünüz hərflərdən fərqli olsanız, istehsalçıya bildirin.
-	
-	İOS və Samsung vəziyyətində bir neçə dəfə bildirdim və növbəti versiyada yamaqlandım.
 
 
 

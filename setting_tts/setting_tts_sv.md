@@ -95,10 +95,6 @@
 	Du kan tänka på det som en felsökningsfunktion.
 	
 	Läsning annorlunda än de faktiska inmatningsbokstäverna inträffar ofta. När den här funktionen är aktiverad är filtret slutfört och det sista tecken som skickas till TTS -sidan visas på skärmen.
-	
-	Om du skiljer dig från de brev du ser, vänligen rapportera till tillverkaren.
-	
-	När det gäller iOS och Samsung har jag rapporterat flera gånger och har lappats i nästa version.
 
 
 

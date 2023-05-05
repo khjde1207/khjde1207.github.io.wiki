@@ -95,10 +95,6 @@
 	Je kunt het beschouwen als een foutopsporingsfunctie.
 	
 	Anders lezen dan de werkelijke invoerletters, treedt vaak op. Wanneer deze functie is ingeschakeld, wordt het filter voltooid en wordt het uiteindelijke teken dat naar de TTS -zijde wordt verzonden op het scherm weergegeven.
-	
-	Als u anders bent dan de letters die u ziet, rapporteer dan aan de fabrikant.
-	
-	In het geval van iOS en Samsung heb ik verschillende keren gemeld en ben ik in de volgende versie gepatcht.
 
 
 

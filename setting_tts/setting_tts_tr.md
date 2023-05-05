@@ -95,10 +95,6 @@
 	Bunu bir hata ayıklama işlevi olarak düşünebilirsiniz.
 	
 	Gerçek giriş harflerinden farklı okuma, genellikle meydana gelir. Bu özellik açıldığında, filtre tamamlanır ve TTS tarafına gönderilen son karakter ekranda görüntülenir.
-	
-	Gördüğünüz harflerden farklıysanız, lütfen üreticiye bildirin.
-	
-	İOS ve Samsung durumunda, birkaç kez bildirdim ve bir sonraki sürümde yamalı oldum.
 
 
 

@@ -95,10 +95,6 @@
 	Anda boleh memikirkannya sebagai fungsi debugging.
 	
 	Membaca secara berbeza dari huruf input sebenar, sering berlaku. Apabila ciri ini dihidupkan, penapis selesai dan watak terakhir dihantar ke bahagian TTS dipaparkan pada skrin.
-	
-	Jika anda berbeza dari huruf yang anda lihat, sila laporkan kepada pengilang.
-	
-	Dalam kes iOS dan Samsung, saya telah melaporkan beberapa kali dan telah ditambal dalam versi seterusnya.
 
 
 

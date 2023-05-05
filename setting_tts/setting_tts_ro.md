@@ -95,10 +95,6 @@
 	Puteți să vă gândiți la ea ca la o funcție de depanare.
 	
 	Citind diferit de literele de intrare reale, apare adesea. Când această caracteristică este pornită, filtrul este finalizat și pe ecran este afișat personajul final trimis pe partea TTS.
-	
-	Dacă sunteți diferit de scrisorile pe care le vedeți, vă rugăm să raportați producătorului.
-	
-	În cazul iOS și Samsung, am raportat de mai multe ori și am fost plasat în următoarea versiune.
 
 
 

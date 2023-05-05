@@ -95,10 +95,6 @@
 	You can think of it as a debugging function.
 	
 	Reading differently from the actual input letters, often occurs. When this feature is turned on, the filter is completed and the final character sent to the TTS side is displayed on the screen.
-	
-	If you are different from the letters you see, please report to the manufacturer.
-	
-	In the case of iOS and Samsung, I have reported several times and have been patched in the next version.
 
 
 

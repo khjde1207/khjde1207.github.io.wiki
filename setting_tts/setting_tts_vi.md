@@ -95,10 +95,6 @@
 	Bạn có thể nghĩ về nó như một chức năng gỡ lỗi.
 	
 	Đọc khác nhau với các chữ cái đầu vào thực tế, thường xảy ra. Khi tính năng này được bật, bộ lọc được hoàn thành và ký tự cuối cùng được gửi đến phía TTS được hiển thị trên màn hình.
-	
-	Nếu bạn khác với các chữ cái bạn thấy, vui lòng báo cáo cho nhà sản xuất.
-	
-	Trong trường hợp của iOS và Samsung, tôi đã báo cáo nhiều lần và đã được vá trong phiên bản tiếp theo.
 
 
 

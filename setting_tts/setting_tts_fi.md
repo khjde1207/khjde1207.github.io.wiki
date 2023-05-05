@@ -95,10 +95,6 @@
 	Voit ajatella sitä virheenkorjaustoiminnona.
 	
 	Lukeminen toisin kuin todelliset syöttökirjeet, usein tapahtuu. Kun tämä ominaisuus on kytketty päälle, suodatin on valmis ja TTS -puolelle lähetetty lopullinen merkki näkyy näytöllä.
-	
-	Jos olet erilainen kuin näkemäsi kirjeet, ilmoita valmistajalle.
-	
-	IOS: n ja Samsungin tapauksessa olen ilmoittanut useita kertoja ja olen korjattu seuraavaan versioon.
 
 
 
